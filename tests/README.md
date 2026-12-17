@@ -17,6 +17,7 @@ With all four skills available, try each request in a clean context without nami
 | Convert the supplied note to a structured note and stop. | tcs-writing, no full-paper expansion |
 | Can these two parameters be unified without weakening the proof? | mathematical-structure, analysis only |
 | Does the introduction explain why we need the lemma? | paper-narrative-review, analysis only |
+| Flag stock phrasing and check terminology against these author samples. | tcs-writing, focused language review only |
 | Inspect the page break before the theorem in the rendered proof. | mathematical-typesetting, inspect only |
 | What does this one symbol refer to? | Answer directly, no editing cycle |
 | Install the role templates in my test directory. | Installation only, no manuscript review |

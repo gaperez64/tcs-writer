@@ -1,6 +1,6 @@
 ---
 name: tcs-writing
-description: Structure a mathematical note, expand a proof, or coordinate writing and scientific review of a theoretical computer science paper. Use the requested stage and scope. For isolated narrative, structural or typographical reviews use the corresponding focused workflow.
+description: Structure a mathematical note, expand a proof, review idiomatic language and terminology, or coordinate writing and scientific review of a theoretical computer science paper. Use the requested stage and scope. For isolated narrative, structural or typographical reviews use the corresponding focused workflow.
 ---
 
 # Coordinate mathematical writing
@@ -21,11 +21,14 @@ If custom agents are configured, use the corresponding roles and supply the inst
 | [Writer](references/WRITER.md) | Current source, project constraints, approved mathematics, structural decisions and style samples. Integrate edits. |
 | [Developmental student](references/STUDENT.md) | Draft and alternatives. Help diagnose difficult transitions and compare repairs over time. |
 | [Independent student](references/STUDENT.md#starting-a-fresh-complete-reading) | Only the reading materials specified in that brief. Use an isolated context without drafting history. |
+| [Language editor](references/LANGUAGE_EDITOR.md) | Fixed text, audience, agreed preferences and relevant writing samples. Read in a fresh context for idiom, repetitive phrasing and disciplinary usage. Return recommendations to the writer. |
 | [Adversarial reviewer](references/REVIEWER.md) | Fixed manuscript, including appendices. Assess it independently before consulting previous reports for regressions. |
 
 For a structural pass use the mathematical-structure skill if available. Otherwise give a reader the headings, definitions, statements, stated dependencies and central proof ideas alone. Ask them to reconstruct the argument before comparing with the proofs. For a pivotal disputed implication, give a separate auditor the precise claim and hypotheses first. Have them attempt a proof or counterexample before revealing the proposed argument.
 
-For a requested narrative pass use paper-narrative-review if available. For requested typography use mathematical-typesetting or check the rendered pages within scope. If an independent role or skill is unavailable, identify the actual checks and limitations. Never represent successive readings in one context as independent.
+For a requested narrative pass use paper-narrative-review if available. For a full paper revision or review, use the language editor after scientific and narrative checks and before typesetting. For a focused language request use that role alone within the requested scope. Keep findings independent of earlier verdicts. Have the writer integrate accepted wording only when authorized. Recheck mathematical changes with the scientist and revised passages with the language editor. Record confirmed terminology preferences in the project brief when authorized.
+
+For requested typography use mathematical-typesetting or check the rendered pages within scope. If an independent role or skill is unavailable, identify the actual checks and limitations. Never represent successive readings in one context as independent.
 
 ## Coordinate a revision
 

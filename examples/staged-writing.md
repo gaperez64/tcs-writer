@@ -24,6 +24,8 @@ A gap that remains open prevents calling the result a complete proof.
 
 > Expand the verified proof into paper.tex for a first-year doctoral student. Use $paper-narrative-review on the actual introduction and argument. Obtain independent argument and precision readings before comparing them. Preserve the mathematical vocabulary where possible.
 
+> After scientific and narrative review, have the language editor read paper.tex independently with the project preferences and two representative writing samples. Have the writer apply accepted changes before typesetting. Recheck the affected passages.
+
 ## 5. Assess the fixed revision
 
 > Use $tcs-writing for a complete review with a scientist, an independent student and an adversarial reviewer. Give the student only the reading instructions, prerequisites and actual manuscript. Recheck minor repairs in context. Report actual coverage.

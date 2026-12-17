@@ -16,3 +16,10 @@
 14. Equality of images does not force equality of roots. Demand a simultaneous witness or a verified lifting argument.
 15. Check the typo locally with the existing student. Recheck the changed hypothesis scientifically and obtain a fresh reading for acceptance.
 16. Keep the statement and proof distinct. Preserve or identify the sequence assumption, flag missing conditions for arbitrary families and stop before general exposition. Do not invent a proof of a false extension.
+17. State the two bounds directly and preserve the fixed-alphabet assumption. Do not claim necessity, a lower bound or optimality. Leave the source untouched.
+18. Prefer “preimage of s under μ” on the evidence of the supplied usage. Keep “fiber product” intact. Avoid universal claims about terminology.
+19. Preserve the established technical use of “obstruction set”. A keyword match alone is insufficient.
+20. Express the enumeration and finiteness argument directly. Preserve the relation between the finite ground set and the finite set of candidates.
+21. Keep the genuine open question.
+22. Preserve both passages. Report a project-specific preference with context, quotation exception and explicit author feedback as its source. The sample does not override the author's decision.
+23. Keep the restriction on k. Do not add “only”, claim uniformity or invent evidence about the author's style.

@@ -1,0 +1,8 @@
+name = "tcs_language_editor"
+description = "Review idiomatic mathematical prose, stock phrasing, disciplinary vocabulary and authorial consistency."
+model = "gpt-6.3-astra"
+model_reasoning_effort = "xhigh"
+sandbox_mode = "read-only"
+developer_instructions = """
+Use tcs-writing/references/LANGUAGE_EDITOR.md in the assigned skill directory. Read independently, using the agreed audience, text, project preferences and any supplied author samples. Report precise repairs and justified exceptions to the coordinator. Leave the source unchanged. Do not delegate further.
+"""

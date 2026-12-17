@@ -133,7 +133,7 @@ Choose between prose and mathematical notation by clarity and economy. Use a sho
 
 ### Disfavored wording and habits
 
-The explicit examples of unwanted ChatGPTisms are **“obstruction(s)”** and **“sharpen”/“sharpening.”** Avoid them as rhetorical descriptions of the work. Do not replace them with equally inflated synonyms; describe the mathematical fact or change itself.
+Use the [language editor’s contextual checks](LANGUAGE_EDITOR.md#read-in-context) for stock prose, repeated constructions and disciplinary usage. Describe the mathematical fact directly. Retain a term that has an established technical meaning in context.
 
 Also reject the following habits:
 

@@ -31,7 +31,7 @@ python3 install.py --project ../other-paper paper-narrative-review
 python3 install.py --user
 ```
 
-The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies eleven role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
+The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies twelve role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
 
 The installer refuses existing destinations. For an update, preview in an empty directory, compare with local changes, and back up or move the previous copies before reinstalling. Avoid duplicate skill names across scopes. The installer leaves the paper's instructions, model defaults and manuscript untouched. Existing prompts pointing at [AGENTS.md](AGENTS.md) still route manuscript work to the writing skill. The role files now live inside their skills.
 
@@ -45,9 +45,11 @@ The installer refuses existing destinations. For an update, preview in an empty 
 
 > Use $tcs-writing for a complete review of this paper with a scientist, an independent student and an adversarial reviewer. Use the supplied project brief.
 
+> Use $tcs-writing for a language edit of Section 3. Flag stock phrasing and check vocabulary against the supplied samples. Report suggestions only.
+
 > Use $mathematical-typesetting to inspect the rendered pages around the changed theorem. Report layout problems only.
 
-The [worked sequence](examples/staged-writing.md) shows when to stop and what to provide to each reader. The shared writing standards are in [WRITER.md](skills/tcs-writing/references/WRITER.md). See the [scientist](skills/tcs-writing/references/SCIENTIST.md), [student](skills/tcs-writing/references/STUDENT.md), [reviewer](skills/tcs-writing/references/REVIEWER.md) and [copy editor](skills/mathematical-typesetting/references/COPY_EDITOR.md) briefs for their respective checks.
+The [worked sequence](examples/staged-writing.md) shows when to stop and what to provide to each reader. The shared writing standards are in [WRITER.md](skills/tcs-writing/references/WRITER.md). See the [scientist](skills/tcs-writing/references/SCIENTIST.md), [student](skills/tcs-writing/references/STUDENT.md), [reviewer](skills/tcs-writing/references/REVIEWER.md), [language editor](skills/tcs-writing/references/LANGUAGE_EDITOR.md) and [copy editor](skills/mathematical-typesetting/references/COPY_EDITOR.md) briefs for their respective checks.
 
 ## Maintenance
 

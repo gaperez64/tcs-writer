@@ -29,9 +29,9 @@ class Distribution(unittest.TestCase):
         self.project.mkdir()
         (self.project / "AGENTS.md").write_text("Author instructions")
 
-    def install(self, *args, success=True):
+    def install(self, *args, success=True, target=None):
         run = subprocess.run([sys.executable, str(ROOT / "install.py"),
-                              "--project", str(self.project), *args],
+                              "--project", str(target or self.project), *args],
                              cwd=self.project, capture_output=True, text=True)
         self.assertEqual(run.returncode == 0, success, run.stderr)
         self.assertEqual((self.project / "AGENTS.md").read_text(), "Author instructions")
@@ -114,7 +114,7 @@ class Distribution(unittest.TestCase):
         skills = self.project / ".agents" / "skills"
         self.assertEqual(contents(skills), contents(ROOT / "skills"))
         files = list(agents.glob("*.toml"))
-        self.assertEqual(len(files), 11)
+        self.assertEqual(len(files), 12)
         for path in files:
             data = tomllib.loads(path.read_text())
             self.assertEqual(data["name"], path.stem)
@@ -129,6 +129,21 @@ class Distribution(unittest.TestCase):
                 self.assertIn(data["model_reasoning_effort"], {"xhigh", "high", "medium"})
                 if path.stem == "tcs_copy_editor":
                     self.assertEqual(data["model"], "gpt-6.2-sol")
+
+    def test_language_editor(self):
+        for profile, effort in (("research", "xhigh"), ("routine", "high")):
+            with self.subTest(profile=profile):
+                directory = self.project / profile
+                directory.mkdir()
+                self.install("--profile", profile, target=directory)
+                path = directory / ".codex" / "agents" / "tcs_language_editor.toml"
+                editor = tomllib.loads(path.read_text())
+                self.assertEqual(editor["model"], "gpt-6.3-astra")
+                self.assertEqual(editor["model_reasoning_effort"], effort)
+                self.assertEqual(editor["sandbox_mode"], "read-only")
+                brief = "tcs-writing/references/LANGUAGE_EDITOR.md"
+                self.assertIn(brief, editor["developer_instructions"])
+                self.assertTrue((directory / ".agents" / "skills" / brief).is_file())
 
     def test_research_profile(self):
         self.check_profile("research")

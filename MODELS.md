@@ -6,7 +6,7 @@ These are suggested starting points for demanding mathematical work. They expres
 | --- | --- | --- |
 | Coordinator (main session) | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
 | Architect, scientist, scientific auditor, adversarial reviewer | GPT-6.3 Astra, Max | GPT-6.3 Astra, Extra High |
-| Proof simplifier, writer, student, argument reader, precision reader | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
+| Proof simplifier, writer, student, argument reader, precision reader, language editor | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
 | Copy editor | GPT-6.3 Astra, High | GPT-6.2 Sol, High |
 | Build and mechanical checks | GPT-6.2 Sol, Medium | GPT-6.2 Sol, Medium |
 
