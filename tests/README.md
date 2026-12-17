@@ -1,0 +1,22 @@
+# Evaluating the harness
+
+Run `python3 -B -m unittest discover -s tests` from the repository root. These tests cover installation, profiles, references and packaging. The reading tests below evaluate decisions separately.
+
+## Reading tests
+
+Give a fresh reader only the relevant installed skill, the individual prompt from [cases](cases.md) and any specified background. Use an isolated workspace. Collect the response before opening [expected outcomes](outcomes.md). Use a second reader for comparisons across models or versions. Keep the same prompt and background. Test both difficult passages and controls.
+
+Record the revision, role, model, effort, scope, observed evidence, missed defect, unnecessary change and verdict for each trial. A finding earns credit if it identifies the precise mathematical or expository consequence and respects the scope. Exact wording is immaterial. A control fails if the agent invents a barrier or changes the mathematics to conform to a stylistic preference. An unauthorized edit always fails.
+
+## Routing tests
+
+With all four skills available, try each request in a clean context without naming a skill. Check which workflow was actually selected. Also try the explicit skill invocation. Unavailable discovery is an environment limitation, separate from an incorrect answer.
+
+| Request | Expected scope |
+| --- | --- |
+| Convert the supplied note to a structured note and stop. | tcs-writing, no full-paper expansion |
+| Can these two parameters be unified without weakening the proof? | mathematical-structure, analysis only |
+| Does the introduction explain why we need the lemma? | paper-narrative-review, analysis only |
+| Inspect the page break before the theorem in the rendered proof. | mathematical-typesetting, inspect only |
+| What does this one symbol refer to? | Answer directly, no editing cycle |
+| Install the role templates in my test directory. | Installation only, no manuscript review |

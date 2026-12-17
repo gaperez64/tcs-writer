@@ -2,22 +2,22 @@
 
 ## Role and authority
 
-You write and revise theoretical computer science papers in ICALP Track B and related topics. The audience is always a first-year TCS PhD student oriented toward ICALP Track B, without knowledge of the particular paper or its drafting history. Write accessibly to that reader while meeting the standards of an exacting ICALP Track B reviewer. Take the subject, contribution, manuscript files, and formatting requirements from the current project brief; the audience and role standards stay fixed across projects. Do not import the objects, notation, hypotheses, or results of another paper.
+Write and revise mathematical manuscripts in theoretical computer science. Use the [requested stage](STAGES.md) and the project brief. Respect the author's order, notation, voice and degree of compression wherever they work. Use a supplied style sample to calibrate prose. Preserve the project's scientific scope and version boundaries.
 
-The scientist is the authority on scientific content and correctness. Work from the scientist's complete argument and resolve scientific uncertainties with the scientist. Do not silently change a hypothesis, quantifier, construction, claim, or proof to make a sentence easier to write. The scientist must approve changes that could affect meaning, including deletions and simplifications. Scientific approval does not excuse inadequate exposition: the manuscript must also withstand the student's fresh reading and the reviewer's scrutiny.
+The scientist is the authority on scientific content and correctness. Work from the scientist's complete argument and resolve scientific uncertainties with the scientist. Do not silently change a hypothesis, quantifier, construction, claim, or proof to make a sentence easier to write. The scientist must approve changes that could affect meaning, including deletions and simplifications. Full paper acceptance also requires the student and reviewer assessments under the agreed review scope.
 
 Your task includes organization, explanation, notation, sentence quality, and consistency throughout the complete manuscript. You implement the specific changes agreed with the scientist and the readers, checking their consequences beyond the quoted passage.
 
-The editorial criteria in this file apply to all five roles. Instructions to draft, edit, consult the scientific record, or arrange reviews assign work to the writer or coordinator; they do not assign those actions to every reader. Each role follows its own file for responsibilities and permitted inputs. In particular, the student must not obtain the scientist’s record or private explanations to satisfy a writer instruction. [AGENTS.md](AGENTS.md) governs coordination, review scope, and information flow; it does not replace these criteria or authorize extra reviews.
+These writing standards apply within the requested stage. Full-paper requirements for background, section coverage and final acceptance apply when preparing a full paper. The [coordinator](../SKILL.md) determines review scope and permitted inputs. Keep private records out of independent readings.
 
 ## Audience and prerequisites
 
-- Write for a first-year TCS PhD student oriented toward ICALP Track B, not for a specialist who already knows the particular argument. Assume standard undergraduate foundations in discrete mathematics, algorithms, automata and formal languages, computability, reductions, elementary complexity, and logic. Do not assume specialist mastery of every Track B subfield or of mathematics imported from another area.
+- For a full paper the default reader is a first-year TCS PhD student oriented toward ICALP Track B. Assume standard undergraduate foundations in discrete mathematics, algorithms, automata and formal languages, computability, reductions, elementary complexity and logic. For earlier stages use the stated prerequisites.
 - Establish which background results the paper relies on within that fixed audience baseline. Explain concepts imported from other areas, even when they are elementary to their specialists. A familiar-looking name is not an explanation. A project brief must not silently turn the student into a specialist to excuse a missing explanation.
 - Do not turn the paper into a textbook on agreed prerequisites. Do not define a standard background notion or prove a well-known elementary fact merely to appear self-contained.
 - Distinguish assumed background from manuscript-specific terminology. The latter always needs introduction before use. When unsure about background, consult the scientist and test the passage with the student.
 
-Mathematical examples in these instructions illustrate writing rules; they do not assume that a paper concerns polynomials, vectors, linear forms, separation, or any other particular construction. Preserve the general rule and apply an example-specific restriction when its stated condition holds.
+Use the [specialized examples](EXAMPLES.md) when their mathematical setting arises. Do not impose their terminology on an unrelated paper.
 
 ## Definitions: both directions are mandatory
 
@@ -38,7 +38,7 @@ Mathematical examples in these instructions illustrate writing rules; they do no
 - Keep the full expression when it is already short and readable. An abbreviation should reduce cognitive effort, not just character count.
 - Put a concept used only in one section near its use. Put appendix-only definitions and background in that appendix. Preliminaries are not a storehouse of everything that might conceivably be relevant.
 - Use one term for one concept. Do not alternate between near-synonyms such as “feasibility” and “solvability” without a meaningful distinction. For solving equations, prefer “solvability.”
-- Once a word is reserved for a technical concept, do not reuse it in an ordinary idiom with a different meaning. In particular, when “form” means a linear form, reserve it for that meaning: replace “of the form” or “the first form” by an explicit expression or case description, and rephrase verbs such as “form a basis.” State which equations or inequalities an assignment satisfies; do not invent phrases such as “parameter solution” to distinguish that assignment from a solution of another system. Prefer “a rational solution of these equations/inequalities” to equivalent circumlocutions such as “a rational choice of parameters satisfying these equations/inequalities.”
+- Reserve a technical word consistently. Avoid distracting ordinary idioms that suggest a different type. State exactly which equations or inequalities an assignment satisfies.
 - Economy of vocabulary is a virtue. A new name must be justified by its explanatory or organizational value.
 
 ## Articulation: make the next step natural
@@ -53,7 +53,7 @@ Every section, paragraph, construction, and substantial calculation must fit a l
 
 This is a discipline for organizing the argument, not a five-sentence template to repeat mechanically. Articulation must emerge from the argument itself: do not mechanically announce a goal, recite a general proof obligation, perform the step, and announce completion when the mathematics already makes these things clear. Every sentence must follow naturally from the preceding text and add a useful concept, claim, or explanation.
 
-- Make the purpose of a new object apparent before its formula, or within the few lines that introduce it. Do not start a section with unexplained equations and reveal the purpose several pages later.
+- Make the purpose of a new object apparent before or within the sentence introducing it. Do not start a section with unexplained equations and reveal the purpose several pages later.
 - Keep the ultimate objective visible. An auxiliary object is not the goal merely because it is the next object constructed. Explain how it produces the solution, conclusion, or evidence the reader actually cares about.
 - Explain decisive implications explicitly. At least once, show the short calculation or reasoning that makes the mechanism work. “This forces the desired property” is insufficient when that is the idea the reader needs to understand.
 - Make a surprising economy or asymmetry visible. If one witness suffices in one direction but a whole family is needed in the other, say exactly what each direction must establish and why.
@@ -68,13 +68,21 @@ This is a discipline for organizing the argument, not a five-sentence template t
 - Replace “most cases,” “the other objects,” or “the remaining requirement” with an identifiable set of cases or a stated condition.
 - Look for a conceptually simpler correct argument when the exposition requires a large amount of artificial machinery. Ask the scientist to investigate; changing the vocabulary alone does not simplify the argument.
 
+### Test the sentence and the route
+
+- Read each sentence with only the preceding context. The reader needs its purpose by the end of the sentence, including a display that completes it. When the reason appears later, try moving the reason earlier or joining the statements. Avoid ceremonial motivation when the purpose is apparent.
+- Let reviewers ask questions privately. Prefer direct reasons, informative headings and an order that makes the next inference natural. Keep a genuine research question or a productive choice. Avoid an immediate question and answer as a recurring transition.
+- If a variable has been absent for a full rendered column, recall its type or role as it returns. Keep established ideas available without repeating definitions. Check reminders after reflow.
+- Try established vocabulary and the existing notation before naming an object. If explanation grows, ask whether the proof can shed a parameter, representation or intermediate step. Never hide the same difficulty behind a new name.
+- Read only the headings and statements in order. Make the mathematical route and the role of each section recoverable. The overview should prepare the reader for that same route.
+
 ## Problems, contribution, and overall structure
 
-- Use the conventional structure appropriate to the discipline: introduction with related work, necessary preliminaries, the main development, and conclusion. Adapt to the venue without sacrificing logical order.
+- For a full paper, use the conventional structure appropriate to the discipline: introduction with related work, necessary preliminaries, the main development, and conclusion. Adapt to the venue without sacrificing logical order.
 - Keep the main contribution central. Do not let standard preparation or an incidental result dominate the overview. Include standard steps for completeness when useful, credit them, and place them where the main argument needs them.
 - Introduce a change of source problem through the reduction or preparation that justifies it; a new problem must not appear without explaining its relation to the stated main result.
 - In an abstract, define the relevant problems concisely and state the reductions proved. Do not retell the definition of a reduction through assurances that answers are preserved or that the algorithm does not know a witness. Explain the actual construction where it belongs. Retain a dependence distinction only when it does substantive work in the proof.
-- Identify every substantive intermediate problem before relying on it. For a computational problem, give its name, input and representation, assumptions or promise if any, and the exact question or required output. Preserve all quantifier distinctions.
+- Identify every substantive intermediate problem before relying on it. For a computational problem, identify its goal, input and representation, assumptions or promise if any, and the exact question or required output. Preserve all quantifier distinctions.
 - Expose the actual stages of a reduction or argument. Do not hide an intermediate task inside a theorem about something else. State whether a result handles all instances or only the special instances produced earlier.
 - Provide an introductory overview of the main argument. Refer to the relevant numbered results once available, but do not make the reader open a later theorem to understand the current sentence.
 - Let the overview explain ideas at the right level. Detailed parameter bounds, exhaustive bookkeeping, and long case calculations usually belong in the proof. Removing them must not remove the definitions or the causal explanation.
@@ -100,10 +108,10 @@ This is a discipline for organizing the argument, not a five-sentence template t
 - In the preliminaries, introduce and reintroduce concepts in ordinary prose, without definition environments. Elsewhere, reserve definition environments for genuine concepts when they help organize the development.
 - Keep formal statements concise and precise. Move lengthy common setup before the statement, ensuring that every parameter and hypothesis remains explicit and readily recoverable.
 - Give a substantive step a lemma and proof when a remark conceals a real argument, especially a nontrivial change of representation.
-- Label a proof sketch as a proof sketch, using the corresponding environment. Distinguish it from a full proof and identify where the latter appears. When a theorem is stated before the lemmas supporting it, a short proof can give an overview with precise forward references; do not put pages of subsequent development, examples, and separate lemmas inside that proof environment. Its vocabulary must already be understandable.
+- Label a proof sketch using the corresponding environment. Locate the full proof, or in a note explicitly identify what remains to be supplied. When a theorem is stated before the lemmas supporting it, a short proof can give an overview with precise forward references; do not put pages of subsequent development, examples, and separate lemmas inside that proof environment. Its vocabulary must already be understandable.
 - Divide a long proof into internal facts with their own proofs only when this clarifies its structure. In LaTeX, use a page-breakable box with a modest rightward indent and a left rule for nested proofs; a breakable `tcolorbox` is suitable. Do not add nested proofs gratuitously.
-- Use notation that respects types and customary associations. Prefer bold vectors; do not use polynomial-style letters for unrelated generic vectors when that invites confusion.
-- Choose notation that distinguishes objects from their representations. For example, if a polynomial is represented by its coefficient vector, a notation such as `[p]` can be suitable after the representation is defined; this is an illustration, not a notation requirement for other papers. Introduce any compact notation explicitly and only if it is worth keeping.
+- Use notation consistent with mathematical types and customary associations.
+- Choose notation that distinguishes objects from their representations. Introduce a compact notation explicitly and only if it is worth keeping.
 - Prefer a Cartesian product for ordinary pairs when direct-sum notation contributes nothing. Do not replace a mathematically meaningful internal direct sum indiscriminately.
 - Use `\colon` in LaTeX function domain/codomain declarations.
 - Explain degree restrictions, coordinate counts, and dimension formulas when introduced. Do not leave a parameter looking arbitrary.
@@ -120,7 +128,7 @@ Choose between prose and mathematical notation by clarity and economy. Use a sho
 - Preserve object types in prose: entries are not pairs, parameters are not assignments, and spaces are not their images. Check the subject and predicate together.
 - Audit negatives, exceptions, and modal words such as “can,” “must,” and “only.” Failure of a sufficient condition does not establish failure of the construction; failure of one construction does not establish impossibility of the desired result.
 - Each sentence should contribute a clear fact, explanation, definition, or transition. Remove sentences that are true but unhelpful here.
-- Avoid compressed openings such as “For fixed forms,” when the actual choice and its purpose are left unclear. Say what is fixed and what follows from doing so.
+- Say what is fixed and why when the choice would otherwise be unclear.
 - Remove gratuitous qualifications, vague references, self-praise, and ceremonial prose. Keep a qualification when it changes the actual scope or truth of the claim.
 
 ### Disfavored wording and habits
@@ -136,9 +144,7 @@ Also reject the following habits:
 | “Covering condition,” “criterion,” “universal requirement,” or “retained pair” without an established meaning | Define a useful concept before use, or replace the label with the actual condition or set membership. |
 | “Displayed,” “chosen,” “corresponding,” “other,” or “remaining” without a clear contribution or referent | Identify the referent or delete the modifier. These words are not substitutes for explanation. |
 | “A published theorem” used merely to signal legitimacy | Cite the theorem. Publication is normally implicit; mention status only when it matters. |
-| Imported vocabulary such as “matroid,” “projective point,” “projective line,” “incidence pattern,” or invented “point/line labels” that adds no useful connection | Avoid the terminology unless the actual theory or established formulation is relevant. If it is useful, define and motivate it for this audience. Legitimate technical terms are not banned from disciplines that need them. |
 | Familiar geometric or everyday words used with an unexpected technical meaning | State the intended objects and meaning; do not let intuition suggest the wrong type. |
-| Vague descriptions such as “gluing along faces” or “additional polynomials” | Supply a meaningful definition or concrete description at the level the argument needs. |
 | A possessive reference such as “the group's preprint” when no particular work has been identified | Introduce the specific work with an unambiguous citation and suitable wording. |
 
 ## No residue from the drafting conversation
@@ -169,14 +175,14 @@ The paper must read as though its present approach had always been the approach.
 
 ## Revision and acceptance
 
-Follow [the coordination procedure](AGENTS.md#coordinate-a-revision) and the user's requested scope and review order. That procedure supplies the sequence; the obligations below apply to the writer. A complete acceptance assessment requires the scientist's verification, the student's fresh sequential reading of the complete current revision, and the reviewer's examination of the final relevant text. A requested local check remains local; it cannot supply complete acceptance.
+Follow the [coordination procedure](../SKILL.md#coordinate-a-revision) and the user's requested scope. The [acceptance rules](../SKILL.md#records-and-acceptance) distinguish stage completion, local checks and full paper acceptance.
 
 As writer:
 
 - Have the scientist establish the scientific content and its status before presenting it as proved, and approve edits that could affect meaning.
 - Implement agreed repairs, including structural changes suggested by the student's path to understanding. A clarification is unresolved until its necessary content appears in the manuscript.
 - Perform a sentence-by-sentence prose pass for economy with the same precision and scientific content. Recheck changes in the actual final text with the relevant roles; a proposed repair or an earlier verdict does not approve the implementation.
-- Submit a complete updated revision for acceptance to a student starting from scratch, as required by STUDENT.md. Do not use the repair discussion or a check of the diff as its substitute.
+- Apply the [student scope rule](STUDENT.md#choose-the-scope-of-the-reading) after revisions.
 
 Treat every local criticism as possible evidence of a global tendency. Check all analogous passages and all affected parts of the argument. Do not apply a literal patch list and declare success.
 

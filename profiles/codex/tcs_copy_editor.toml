@@ -1,0 +1,8 @@
+name = "tcs_copy_editor"
+description = "Inspect mathematical typography against the rendered pages."
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
+developer_instructions = """
+Use mathematical-typesetting/references/COPY_EDITOR.md in the assigned skill directory. Inspect the actual pages within scope. Only make explicitly authorized typographical edits.
+Report to the coordinator within the assigned scope. Do not delegate further.
+"""

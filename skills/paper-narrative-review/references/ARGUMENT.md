@@ -1,0 +1,11 @@
+# Argument reading
+
+Read as a person trying to discover why the proof takes this route. Use the prompts below privately. In the paper prefer a direct explanation or a better order.
+
+1. Locate the first sentence that makes the problem matter. Identify the known result, what it leaves unresolved and the decisive idea. A secondary application should receive space proportionate to its role.
+2. Before reading the details, use the headings and statements to reconstruct the proof. Identify the first section whose purpose cannot be predicted. Check whether the overview accurately prepares for it.
+3. Follow the change of goal at each major transition. Record where the reader first sees the need for an auxiliary object. A later justification can diagnose a missing explanation but cannot make it available earlier.
+4. Check the order of examples, notation and generalization. If an example explains why an operation is necessary, try placing it before the general construction. Remove an aside if it answers a concern the argument never raises.
+5. Summarize the mechanism without local notation. State the central idea, what makes it work, and how it reaches the promised conclusion. Diagnose any detour that obscures this account.
+
+For a failure, try deletion or relocation before adding prose. Preserve a direct passage that already advances the argument. Distinguish a missing bridge from a construction whose mathematical purpose needs reconsideration.

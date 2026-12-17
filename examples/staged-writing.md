@@ -1,0 +1,31 @@
+# From a specialist note to a paper
+
+Suppose the author has a short note proving a decision theorem. Keep each request separate. Stop after each deliverable. Supply the approved source, its prerequisites, protected files and scientific record when resuming. Use the recipient's actual tools and file names.
+
+## 1. Expose the logical structure
+
+> Use $tcs-writing and $mathematical-structure. Preserve note.tex and write structured.tex for a specialist new to this proof. Keep the order unless a dependency requires a move. Identify the independent statements, proof boundaries and remarks. Record gaps. Defer the introduction and background. Give an independent architect only the statements, headings, definitions, dependencies and central ideas before comparing against the proof.
+
+A useful report might say that the existence argument needs no change, but the algorithm relies on a stopping test mentioned only in a remark. Promote that argument to a lemma and record any missing implication.
+
+## 2. Verify the structured note
+
+> Review structured.tex without editing. Give an independent auditor the exact stopping claim and assumptions. Obtain a proof attempt or counterexample before sharing the author's proof. Trace downstream uses with the scientist. Distinguish missing explanations from unsupported claims.
+
+Keep the auditor's first answer. Resolve disputes with explicit derivations. A clean outline can still contain an open claim.
+
+## 3. Complete the mathematics
+
+> Use $tcs-writing to write proof.tex for a researcher in the field. Fill the justified gaps, retain explicit outstanding issues and check the examples and cited results. Have a developmental student compare the proposed explanations. Report changes to the proof, vocabulary and length separately.
+
+A gap that remains open prevents calling the result a complete proof.
+
+## 4. Write for the final reader
+
+> Expand the verified proof into paper.tex for a first-year doctoral student. Use $paper-narrative-review on the actual introduction and argument. Obtain independent argument and precision readings before comparing them. Preserve the mathematical vocabulary where possible.
+
+## 5. Assess the fixed revision
+
+> Use $tcs-writing for a complete review with a scientist, an independent student and an adversarial reviewer. Give the student only the reading instructions, prerequisites and actual manuscript. Recheck minor repairs in context. Report actual coverage.
+
+Request $mathematical-typesetting separately if desired.

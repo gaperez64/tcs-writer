@@ -1,37 +1,54 @@
 # tcs-writer
 
-Reusable writing and review instructions for theoretical computer science papers, addressed to a first-year TCS PhD student oriented toward ICALP Track B. The set covers five roles: writer, scientist, student, reviewer, and copy editor.
+Writing and independent review of theoretical computer science papers. Start with a specialist's note, expose the logical structure, complete the proofs and develop the exposition at the pace you choose. Each pass can also run on its own. The default full-paper reader is a first-year TCS doctoral student oriented toward ICALP Track B. These are working preferences, independent of venue rules.
 
-These are the author's working preferences, not official ICALP policies or a substitute for a particular year's submission rules.
+A **skill** is a procedure for a task. A **role** describes the responsibility of a reader or writer. An **agent** is a model instance assigned that responsibility. The **harness** coordinates their inputs, revision order and acceptance checks. This repository supplies instructions and optional agent settings. The client performs delegation.
 
-## Get started
+## Choose a workflow
+
+| Skill | Use |
+| --- | --- |
+| [tcs-writing](skills/tcs-writing/SKILL.md) | Coordinate a staged draft or a manuscript review. Read the [stages](skills/tcs-writing/references/STAGES.md) and [project brief](skills/tcs-writing/references/PROJECT-BRIEF.md). |
+| [mathematical-structure](skills/mathematical-structure/SKILL.md) | Reconstruct the proof from statements or test whether a proposed simplification removes mathematical work. |
+| [paper-narrative-review](skills/paper-narrative-review/SKILL.md) | Read for progression and precision independently. Review only, or revise when asked. |
+| [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Inspect source and rendered pages together. |
+
+## Install
+
+Clone this repository beside your project. You can simply point an assistant to the relevant `SKILL.md` in this checkout. For [skill discovery](https://developers.openai.com/codex/skills/) use the installer from the checkout with Python 3.11 or later, standard library only. Choose one of these alternatives.
 
 ```sh
-git clone https://github.com/michaelcadilhac/tcs-writer.git
+# Preview a full installation in an existing manuscript directory.
+python3 install.py --project ../paper --profile research --dry-run
+
+# Install all four skills and optional research agents.
+python3 install.py --project ../paper --profile research
+
+# Install only one skill in another project.
+python3 install.py --project ../other-paper paper-narrative-review
+
+# Install all skills for your account, without custom agents.
+python3 install.py --user
 ```
 
-Keep this checkout available alongside your paper and point the coordinating assistant to [AGENTS.md](AGENTS.md). Alternatively, copy the complete instruction set into a dedicated directory in the paper's workspace. Preserve any existing workspace instructions rather than replacing them.
+The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies eleven role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
 
-Supply a brief for your paper using the [project-brief checklist](AGENTS.md#project-brief), then request the task you want performed. Available agents and tools depend on the system you use; these files do not create agents themselves.
+The installer refuses existing destinations. For an update, preview in an empty directory, compare with local changes, and back up or move the previous copies before reinstalling. Avoid duplicate skill names across scopes. The installer leaves the paper's instructions, model defaults and manuscript untouched. Existing prompts pointing at [AGENTS.md](AGENTS.md) still route manuscript work to the writing skill. The role files now live inside their skills.
 
-## Example requests
+## First requests
 
-For a revision:
+> Use $mathematical-structure to reconstruct the argument from the statements, then compare with the proofs. Report only.
 
-> Follow tcs-writer/AGENTS.md. Revise the manuscript identified in the attached project brief to address the listed issues.
+> Use $tcs-writing to turn note.tex into structured.tex. Stop at the structured note. Preserve the order and flag missing arguments. Leave note.tex intact.
 
-For a complete review:
+> Use $paper-narrative-review to assess the introduction against the proofs. Give me independent argument and precision readings. Do not edit.
 
-> Follow tcs-writer/AGENTS.md. Use separate scientist, fresh student, and reviewer agents to check the complete current revision identified in the attached brief.
+> Use $tcs-writing for a complete review of this paper with a scientist, an independent student and an adversarial reviewer. Use the supplied project brief.
 
-For typography:
+> Use $mathematical-typesetting to inspect the rendered pages around the changed theorem. Report layout problems only.
 
-> Follow tcs-writer/AGENTS.md. Have the copy editor inspect the current source and rendered PDF identified in the attached brief.
+The [worked sequence](examples/staged-writing.md) shows when to stop and what to provide to each reader. The shared writing standards are in [WRITER.md](skills/tcs-writing/references/WRITER.md). See the [scientist](skills/tcs-writing/references/SCIENTIST.md), [student](skills/tcs-writing/references/STUDENT.md), [reviewer](skills/tcs-writing/references/REVIEWER.md) and [copy editor](skills/mathematical-typesetting/references/COPY_EDITOR.md) briefs for their respective checks.
 
-Replace `tcs-writer/` with the path to your checkout or copied instruction directory.
+## Maintenance
 
-## Documentation
-
-- [AGENTS.md](AGENTS.md): coordination, role inputs, revision workflow, records, and acceptance.
-- [WRITER.md](WRITER.md): shared writing requirements.
-- Role instructions: [scientist](SCIENTIST.md), [student](STUDENT.md), [reviewer](REVIEWER.md), and [copy editor](COPY_EDITOR.md).
+Run `python3 -B -m unittest discover -s tests` and follow the [behavioral evaluation guide](tests/README.md) when changing a workflow. Keep research records and manuscript-specific instructions in the manuscript's own repository.

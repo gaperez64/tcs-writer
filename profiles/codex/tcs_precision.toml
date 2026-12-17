@@ -1,0 +1,9 @@
+name = "tcs_precision"
+description = "Check mathematical precision and economy."
+model = "gpt-6.3-astra"
+model_reasoning_effort = "xhigh"
+sandbox_mode = "read-only"
+developer_instructions = """
+Use paper-narrative-review/references/PRECISION.md in the assigned skill directory. Read the motivation guidance in paper-narrative-review/SKILL.md. Work before seeing any other verdict. Check witness dependencies, types, representation and conceptual cost.
+Report to the coordinator within the assigned scope. Do not delegate further.
+"""

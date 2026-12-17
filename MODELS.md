@@ -1,0 +1,19 @@
+# Choosing agents
+
+These are suggested starting points for demanding mathematical work. They express a resource preference. Apply the same intellectual and evidence standards regardless of model. Check which models and efforts the current client supports. Report material substitutions, especially when independence is unavailable.
+
+| Assignment | Research profile | Routine profile |
+| --- | --- | --- |
+| Coordinator (main session) | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
+| Architect, scientist, scientific auditor, adversarial reviewer | GPT-6.3 Astra, Max | GPT-6.3 Astra, Extra High |
+| Proof simplifier, writer, student, argument reader, precision reader | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
+| Copy editor | GPT-6.3 Astra, High | GPT-6.2 Sol, High |
+| Build and mechanical checks | GPT-6.2 Sol, Medium | GPT-6.2 Sol, Medium |
+
+Use standard speed where available. Reserve Ultra for a hard mathematical dispute or an unusually difficult proof search. For a local correction the best economy is usually to involve fewer roles. The student's limited background is a reading contract. Even a highly capable reader must say which preceding words justify a step.
+
+## How the settings take effect
+
+Select the coordinator in the main session. The optional [agent files](profiles/codex) contain the research settings for delegated work. The [installer](README.md#install) can apply the routine settings instead. Neither option changes the main session. These files are templates for clients that support [custom agents](https://developers.openai.com/codex/subagents/). A Markdown recommendation alone does not select a model.
+
+Use only relevant roles. Specify the exact revision, reading files, scope and requested return in each assignment. Give isolated readers a new context without the drafting conversation. Send concise findings back to the coordinator. Stage independent reviews when capacity is limited, collecting each verdict before sharing other reports. Keep one writer. Never infer independence from the number of role names in a report.
