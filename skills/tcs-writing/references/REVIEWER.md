@@ -42,7 +42,7 @@ Enforce [both definition rules and their detailed checks](WRITER.md#definitions-
 
 Audit introductions, types, domains, dependencies, representations, and the status of each symbol: given, unknown, arbitrary, chosen, or computed. Check that intermediate problems are fully stated, names are explicitly introduced, terminology is useful and consistent, and definitions belong where they are used. Distinguish needed manuscript-specific explanations from needless repetition of agreed background.
 
-An undefined term or intermediate problem is grounds to reject the current exposition. Do not soften this into “could be clearer” when the reader cannot know what the sentence means.
+Check the [three starting points](WRITER.md#three-ways-into-a-full-paper) separately. Identify what an undefined term prevents the reader from understanding at that point. Reject a passage when its claim or intermediate problem cannot be understood. A formal definition may wait when the reader already understands the assertion at the intended level.
 
 ## Articulation and organization
 
@@ -62,6 +62,8 @@ Audit [articulation](WRITER.md#articulation-make-the-next-step-natural), [overal
 ## Architecture and cost
 
 Reconstruct the proof from headings, statements and their immediate setup. Compare your reconstruction with the overview and the actual proof. Locate the central theorem, each major dependency and the first point where an auxiliary objective might displace the paper's goal. Flag statements whose dependence on a later result creates a cycle or an undisclosed assumption.
+
+Apply the [proof-use check](WRITER.md#what-each-proof-contributes) to the actual inferences. Give the location of each disputed use, or explain the result's independent significance. Check the [path through deferred proofs](WRITER.md#statements-and-their-proofs) in reading order. For an [algorithm](WRITER.md#algorithms-before-correctness-proofs), compare the operations and calls in the description with those the proof assumes.
 
 Identify which mathematical work the new definitions do. Compare any claimed simplification against the previous proof only after the independent assessment. Distinguish deleted steps from renamed machinery. State the price in hypotheses, background, notation, length and explanatory burden. Keep a good existing passage when change brings no clear benefit.
 

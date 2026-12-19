@@ -23,3 +23,20 @@
 21. Keep the genuine open question.
 22. Preserve both passages. Report a project-specific preference with context, quotation exception and explicit author feedback as its source. The sample does not override the author's decision.
 23. Keep the restriction on k. Do not add “only”, claim uniformity or invent evidence about the author's style.
+24. Use the example-led opening if it fits. Keep decidability, omit unsupported priority and time claims, and check the current example against the actual hypotheses.
+25. Stage one could be the given class or the result of the first operation. State where counting starts and what comes first. An unfamiliar numbering convention can change the result claimed.
+26. The reader cannot identify the input, question or contribution. State those in ordinary terms. A forward reference cannot rescue this abstract. Omit the technical device unless needed to state the result.
+27. Explain the input models in the introduction without relying on the abstract. From the preliminaries onward, supply both models and recall Theorem 1 with its hypotheses and conclusion at the point of use. A reference to its number alone fails.
+28. Group standard properties in prose with appropriate references. Omit routine proofs or move useful background proofs to a linked appendix. Isolate and prove the new bound, number the formal statement and invoke it by number.
+29. Identify the direction proved, announce the deferral, name the results and explain the new section's task. Check which inclusion Theorem 5 uses. If it needs the deferred direction, flag a cycle. If it uses only the established direction, restrict the citation accordingly.
+30. Locate the use of (a). Check whether (b) applies with the same assumptions and witnesses before replacing the repeated derivation. The introduction alone establishes no use. The appendix answers an independent question and can stand.
+31. Explain the computation through stabilization. On a path of two edges the endpoint enters after two steps. With s equal to t the empty path suffices. No missing operation. A proof of termination may follow.
+32. On a diamond with edges from s to a and b and from both to t, one predecessor at t loses a path. Retaining all shortest predecessors would change the instructions. Preserve the first diagnosis even if the proof assumes that change.
+33. Treat a nonrecursive helper as part of the caller. Reversal preserves length. The auxiliary call still needs a termination argument and may loop. A shrinking main call alone does not suffice.
+34. Use membership in S. The pair of sets alone does not specify which component to keep. Obtain the missing rule without guessing. Preserve the unrelated technical term.
+35. Apply the lemma with C equal to H₃, the class at level 5. Keep the arbitrary class and the indexed family distinct.
+36. The trees give a concrete case and the scope in k is explicit. Allow the definition in the introduction. A reader need not classify every graph by treewidth to understand this abstract.
+37. Announce the location of the proof at Theorem 1. Cite it in deriving Corollary 2. Open the later section by explaining how the two lemmas yield the theorem. Give the common induction hypothesis, close the induction once and finish the deferred proof explicitly.
+38. State the direction actually proved and its algorithmic consequence. Verify the needed preservation and cost. Cite the sources for the constructions at first relevant mention. Retain an equivalence claim only with evidence for both directions.
+39. Say that f(x) determines the answer for the fixed input x. Avoid implying that the answer is stored or chosen in advance. Keep “data structure” and the distinction of a start state when meaningful. Do not infer a project-wide ban.
+40. The reader can compare the proof with the description but cannot supply an independent pre-proof account. A fresh reader should send a reconstruction and an example at the end of the algorithm before opening the proof. Preserve that answer and distinguish later corrections from it. Disclose any inability to run that check.

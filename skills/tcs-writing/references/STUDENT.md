@@ -40,7 +40,7 @@ Judge the effect of the changes together. A typo, a local notation reminder, a l
 
 For a complete reading, begin on the first page, including any abstract and introduction, and read the complete manuscript. For a focused check, follow the same order within the affected passages. At each point, rely only on the declared prerequisites and what the current manuscript has already supplied.
 
-- Do not silently read ahead to rescue an undefined term. A later definition may help diagnose the repair, but it does not erase the failure at first use.
+- Do not silently read ahead to rescue an undefined term. A later definition may help diagnose the repair, but it does not erase the failure at first use. Apply the [three starting points](WRITER.md#three-ways-into-a-full-paper) at the appropriate scope. For a named hypothesis in an abstract, try to state a concrete case covered by the result. Distinguish needing the definition to understand the claim from wanting to check the most general case.
 - A section boundary does not erase knowledge correctly established earlier in this same reading. Keep track of the present objective and what earlier results have actually established.
 - A cross-reference is useful only if the current sentence already conveys a meaningful claim. “Defined later” cannot excuse unintelligible prose now.
 - The overview may omit proof details, but must introduce its concepts and explain its goals. Read it with the same discipline about first uses as the formal development.
@@ -64,11 +64,17 @@ For each failure, quote the first offending sentence and record its page and col
 
 Choose an input on which the distinction matters. Point to the object denoted by each phrase, perform the operation or exhibit the witnesses, and say what the result means. Keep track of which choices must coincide. If two readings seem possible, try an input on which they differ. For a general claim you need only illustrate the claim, without proving it or running an algorithm that the paper has yet to give.
 
-When the kind of object changes, write down each intermediate object and the operation connecting it to the next. For example, a path, its label and membership of the label in a language are three different things. Which words in the text license each step? Check the introduction on its own as well. If only the abstract supplied a convention, flag the first use that depends on it.
+When the kind of object changes, write down each intermediate object and the operation connecting it to the next. For example, a path, its label and membership of the label in a language are three different things. Which words in the text license each step? Check the introduction without the abstract, then the formal development starting at the preliminaries. Flag the first use of a convention supplied only in the omitted pages. Do this without reading ahead.
 
 **Record the example before moving on.** Give the page and column, a short quotation, the input and result, and the earlier words authorizing the interpretation. A short calculation suffices. Reuse an example when the next sentence develops it, recording what changes. A summary of the author's purpose alone does not pass this check.
 
-If the example requires a convention you supplied yourself, a later definition or an unstated identification, record a blocking defect at the first phrase that requires it. Write down the precise choice you could not make. Only then read ahead to locate a possible repair. Keep the original objection even if the next sentence settles the question. The exercise belongs in the review log. Ask for an example in the paper only when it explains the point more simply than the direct wording would.
+If illustrating the claim at the level stated requires a convention you supplied yourself, a later definition or an unstated identification, record a blocking defect at the first phrase that requires it. Write down the precise choice you could not make. Only then read ahead to locate a possible repair. Keep the original objection even if the next sentence settles the question. The exercise belongs in the review log. Ask for an example in the paper only when it explains the point more simply than the direct wording would.
+
+## Reconstructing an algorithm
+
+When a central algorithm is in scope, stop at the end of its description before reading the proof. Use only the preceding paper and the agreed background. Reconstruct the [computation](WRITER.md#algorithms-before-correctness-proofs) in your own words and try a small input on which the choices matter. Follow the calls, then the returned values back to the answer. Include a boundary case when it can distinguish two readings.
+
+Identify what the description supplies, what you took from earlier definitions, and the first operation, if any, you could not perform. Separate a missing instruction from a pending proof of correctness or termination. If a pre-proof reading was requested, send this account before continuing. Keep the first account intact. If you have already seen the proof, disclose that limitation. After reading on, say exactly what the proof confirmed or forced you to change. Report reconstructibility separately from the whole-paper verdict.
 
 ## Ask why a detail is singled out
 

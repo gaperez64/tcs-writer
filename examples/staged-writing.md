@@ -22,12 +22,16 @@ A gap that remains open prevents calling the result a complete proof.
 
 ## 4. Write for the final reader
 
-> Expand the verified proof into paper.tex for a first-year doctoral student. Use $paper-narrative-review on the actual introduction and argument. Obtain independent argument and precision readings before comparing them. Preserve the mathematical vocabulary where possible.
+> Use $tcs-writing to expand the verified proof into paper.tex for a first-year doctoral student. Check that the introduction stands on its own and that the formal development can be read starting at the preliminaries. Preserve the mathematical vocabulary where possible.
 
-> After scientific and narrative review, have the language editor read paper.tex independently with the project preferences and two representative writing samples. Have the writer apply accepted changes before typesetting. Recheck the affected passages.
+> After scientific and reader checks, have the language editor read paper.tex independently with the project preferences and two representative writing samples. Have the writer apply accepted changes before typesetting. Recheck the affected passages.
 
 ## 5. Assess the fixed revision
 
 > Use $tcs-writing for a complete review with a scientist, an independent student and an adversarial reviewer. Give the student only the reading instructions, prerequisites and actual manuscript. Recheck minor repairs in context. Report actual coverage.
+
+For a paper whose contribution includes a recursive algorithm, the review request could add the following.
+
+> Ask the independent student to stop after the pseudocode and send their reconstruction and a small worked example before reading the proof. Then have the same student finish the reading and report any changes to the reconstruction. Report before editing.
 
 Request $mathematical-typesetting separately if desired.
