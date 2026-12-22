@@ -10,7 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = {"mathematical-structure", "mathematical-typesetting",
-         "paper-narrative-review", "tcs-writing"}
+         "paper-narrative-review", "proof-search", "tcs-writing"}
 
 
 def links(path):
@@ -114,7 +114,7 @@ class Distribution(unittest.TestCase):
         skills = self.project / ".agents" / "skills"
         self.assertEqual(contents(skills), contents(ROOT / "skills"))
         files = list(agents.glob("*.toml"))
-        self.assertEqual(len(files), 12)
+        self.assertEqual(len(files), 13)
         for path in files:
             data = tomllib.loads(path.read_text())
             self.assertEqual(data["name"], path.stem)
@@ -129,6 +129,36 @@ class Distribution(unittest.TestCase):
                 self.assertIn(data["model_reasoning_effort"], {"xhigh", "high", "medium"})
                 if path.stem == "tcs_copy_editor":
                     self.assertEqual(data["model"], "gpt-6.2-sol")
+
+    def test_proof_search_profiles(self):
+        for profile, effort in (("research", "max"), ("routine", "xhigh")):
+            with self.subTest(profile=profile):
+                directory = self.project / profile
+                directory.mkdir()
+                self.install("--profile", profile, target=directory)
+                for role, brief in (("tcs_searcher", "proof-search/references/SEARCH.md"),
+                                    ("tcs_auditor", "mathematical-structure/SKILL.md")):
+                    path = directory / ".codex" / "agents" / (role + ".toml")
+                    agent = tomllib.loads(path.read_text())
+                    self.assertEqual(agent["model"], "gpt-6.3-astra")
+                    self.assertEqual(agent["model_reasoning_effort"], effort)
+                    self.assertEqual(agent["sandbox_mode"], "read-only")
+                    self.assertIn(brief, agent["developer_instructions"])
+                    self.assertTrue((directory / ".agents" / "skills" / brief).is_file())
+
+    def test_add_proof_search_to_customized_project(self):
+        self.install(*sorted(NAMES - {"proof-search"}))
+        skills = self.project / ".agents" / "skills"
+        (skills / "tcs-writing" / "SKILL.md").write_text("local convention")
+        agents = self.project / ".codex" / "agents"
+        agents.mkdir(parents=True)
+        (agents / "tcs_auditor.toml").write_text('name = "local"')
+        baseline = contents(self.project)
+        self.install("proof-search")
+        expected = dict(baseline)
+        for path, data in contents(ROOT / "skills" / "proof-search").items():
+            expected[Path(".agents/skills/proof-search") / path] = data
+        self.assertEqual(contents(self.project), expected)
 
     def test_language_editor(self):
         for profile, effort in (("research", "xhigh"), ("routine", "high")):

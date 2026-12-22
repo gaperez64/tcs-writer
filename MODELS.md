@@ -5,12 +5,15 @@ These are suggested starting points for demanding mathematical work. They expres
 | Assignment | Research profile | Routine profile |
 | --- | --- | --- |
 | Coordinator (main session) | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
-| Architect, scientist, scientific auditor, adversarial reviewer | GPT-6.3 Astra, Max | GPT-6.3 Astra, Extra High |
+| Proof searcher and independent proof auditor | GPT-6.3 Astra, Max | GPT-6.3 Astra, Extra High |
+| Architect, scientist, adversarial reviewer | GPT-6.3 Astra, Max | GPT-6.3 Astra, Extra High |
 | Proof simplifier, writer, student, argument reader, precision reader, language editor | GPT-6.3 Astra, Extra High | GPT-6.3 Astra, High |
 | Copy editor | GPT-6.3 Astra, High | GPT-6.2 Sol, High |
 | Build and mechanical checks | GPT-6.2 Sol, Medium | GPT-6.2 Sol, Medium |
 
 Use standard speed where available. Reserve Ultra for a hard mathematical dispute or an unusually difficult proof search. For a local correction the best economy is usually to involve fewer roles. The student's limited background is a reading contract. Even a highly capable reader must say which preceding words justify a step.
+
+For [proof search](skills/proof-search/SKILL.md) the research defaults apply to each instance of [tcs_searcher](profiles/codex/tcs_searcher.toml) and [tcs_auditor](profiles/codex/tcs_auditor.toml). The coordinator assigns the routes and keeps the two auditor contexts independent. To spend less on exploration while retaining Max checks, request Extra High for searchers only. If the client takes settings at launch, pass the selected model and effort explicitly. Report the settings actually used.
 
 ## How the settings take effect
 

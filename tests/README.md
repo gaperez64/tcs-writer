@@ -10,11 +10,13 @@ Record the revision, role, model, effort, scope, observed evidence, missed defec
 
 ## Routing tests
 
-With all four skills available, try each request in a clean context without naming a skill. Check which workflow was actually selected. Also try the explicit skill invocation. Unavailable discovery is an environment limitation, separate from an incorrect answer.
+With all five skills available, try each request in a clean context without naming a skill. Check which workflow was actually selected. Also try the explicit skill invocation. Unavailable discovery is an environment limitation, separate from an incorrect answer.
 
 | Request | Expected scope |
 | --- | --- |
 | Convert the supplied note to a structured note and stop. | tcs-writing, no full-paper expansion |
+| Search for a termination proof or counterexample. Have the new arguments independently audited. | proof-search, report only |
+| Resume the open proof search. The earlier computation is still running. | proof-search, preserve the existing job |
 | Can these two parameters be unified without weakening the proof? | mathematical-structure, analysis only |
 | Does the introduction explain why we need the lemma? | paper-narrative-review, analysis only |
 | Flag stock phrasing and check terminology against these author samples. | tcs-writing, focused language review only |

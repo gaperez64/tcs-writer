@@ -9,6 +9,7 @@ A **skill** is a procedure for a task. A **role** describes the responsibility o
 | Skill | Use |
 | --- | --- |
 | [tcs-writing](skills/tcs-writing/SKILL.md) | Coordinate a staged draft or a manuscript review. Read the [stages](skills/tcs-writing/references/STAGES.md) and [project brief](skills/tcs-writing/references/PROJECT-BRIEF.md). |
+| [proof-search](skills/proof-search/SKILL.md) | Pursue an open proof, counterexample or new construction through independent searches and adversarial checks. |
 | [mathematical-structure](skills/mathematical-structure/SKILL.md) | Reconstruct the proof from statements or test whether a proposed simplification removes mathematical work. |
 | [paper-narrative-review](skills/paper-narrative-review/SKILL.md) | Read for progression and precision independently. Review only, or revise when asked. |
 | [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Inspect source and rendered pages together. |
@@ -21,7 +22,7 @@ Clone this repository beside your project. You can simply point an assistant to 
 # Preview a full installation in an existing manuscript directory.
 python3 install.py --project ../paper --profile research --dry-run
 
-# Install all four skills and optional research agents.
+# Install all five skills and optional research agents.
 python3 install.py --project ../paper --profile research
 
 # Install only one skill in another project.
@@ -31,11 +32,15 @@ python3 install.py --project ../other-paper paper-narrative-review
 python3 install.py --user
 ```
 
-The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies twelve role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
+The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies thirteen role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
 
 The installer refuses existing destinations. For an update, preview in an empty directory, compare with local changes, and back up or move the previous copies before reinstalling. Avoid duplicate skill names across scopes. The installer leaves the paper's instructions, model defaults and manuscript untouched. Existing prompts pointing at [AGENTS.md](AGENTS.md) still route manuscript work to the writing skill. The role files now live inside their skills.
 
+To add proof search to an existing four-skill research installation, run `python3 install.py --project ../paper proof-search` and copy just [tcs_searcher.toml](profiles/codex/tcs_searcher.toml) into the project's `.codex/agents/` if absent. The existing auditor profile serves both independent readers.
+
 ## First requests
+
+> Use $proof-search for a full round. Find a direct termination argument or a counterexample to the proposed bound. Keep the hypotheses fixed, have the pivotal claims independently checked and leave the manuscript unchanged.
 
 > Use $mathematical-structure to reconstruct the argument from the statements, then compare with the proofs. Report only.
 
