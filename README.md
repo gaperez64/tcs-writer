@@ -18,6 +18,64 @@ Use the [assignment table](skills/tcs-writing/references/ROUTING.md) for require
 
 ## Install
 
+For a manuscript that uses the full research profile, [pin a Git submodule](#pin-a-git-submodule). This keeps the five skills and eleven profiles on the same revision. For a single skill, a user-wide installation or the routine profile, use the [copy installer](#install-copies). Choose one method per project to avoid duplicate skills and role names.
+
+### Pin a Git submodule
+
+Use a checkout that supports symbolic links. Run the following once from the manuscript repository root. If you already have copies, follow the migration instructions below first.
+
+```sh
+git submodule add https://github.com/michaelcadilhac/tcs-writer.git tools/tcs-writer
+mkdir -p .agents/skills .codex/agents
+ln -s ../../tools/tcs-writer/skills .agents/skills/tcs-writer
+ln -s ../../tools/tcs-writer/profiles/codex .codex/agents/tcs-writer
+git add .gitmodules tools/tcs-writer .agents/skills/tcs-writer .codex/agents/tcs-writer
+git diff --cached --submodule=short
+git commit -m "Pin tcs-writer skills and research profiles"
+```
+
+Both links are relative to their containing directories. Leave unrelated skills and agents beside them. Codex discovers the original names recursively, so a prompt can still request `tcs_student`. The links expose the [research settings](MODELS.md) directly.
+
+**Migrating from copies.** Compare the installed skill folders and agent TOMLs with the intended revision. Preserve any local changes and remove only the copies owned by tcs-writer. Check that neither link destination already exists. Update project instructions and Markdown links, for example from `.agents/skills/tcs-writing/SKILL.md` to `.agents/skills/tcs-writer/tcs-writing/SKILL.md` and from `.codex/agents/tcs_student.toml` to `.codex/agents/tcs-writer/tcs_student.toml`. Commit the removal of the old copies with the new links. Fork or start a new conversation after this move.
+
+### Clone and update
+
+Clone the manuscript with `git clone --recurse-submodules`, or run the following from an existing checkout. Repeat after pulling a change to the pin or switching to another manuscript revision.
+
+```sh
+git submodule update --init --recursive -- tools/tcs-writer
+```
+
+This checks out the commit recorded by the manuscript. Until the submodule is initialized both links are dangling. Review the project and its configuration before marking it trusted in Codex. For remote work, check trust and symlink support on the host running Codex.
+
+To adopt the latest upstream revision deliberately, start from the current pin with a clean submodule. Review the changes, including any new roles, before committing the new pin in the manuscript repository.
+
+```sh
+git submodule update --remote --checkout -- tools/tcs-writer
+git diff --submodule=log -- tools/tcs-writer
+git add tools/tcs-writer
+git commit -m "Update tcs-writer"
+```
+
+To try a specific release, fetch the submodule and check out the desired commit there instead of using `--remote`. The links stay fixed. Commit only the new pin for a routine update. To return to the recorded revision before staging, run the initialization command again.
+
+### When to fork a conversation
+
+A new conversation or a fork of the current one on the same server picks up the full set of profiles. **Fork to keep the discussion and refresh the profiles** after adding, removing, renaming or moving agent files, changing descriptions, or switching installation methods. A daemon restart is unnecessary for a fork.
+
+| Change | What to do |
+| --- | --- |
+| Skill instructions or reference files | Ask the reader to reopen the changed files. New skills appeared on the next turn in testing. |
+| Model or reasoning effort in an existing profile at the same path | Check the advertised settings on the next turn. Fork if stale. |
+| Agent names, descriptions, file paths or membership of the collection | Fork or start a new conversation before delegating. |
+| Agent developer instructions | Fork as a precaution. Live reloading of those instructions was not tested. |
+
+To verify discovery, ask Codex to list the currently available skills and the roles, models and efforts exposed by `spawn_agent`, without launching any agents. Check all five skills and eleven research profiles. If an existing conversation must keep its original ID, restarting the host's Codex app server and resuming that conversation also refreshed the list in testing. Let other work finish first.
+
+These observations come from Codex 0.177.3 with `multi_agent_v2` enabled. Reconnecting to a loaded thread, reloading skills and requesting a configuration reload left the old role list in place. The checks inspected the model-visible tool definitions. They did not exercise running agents.
+
+### Install copies
+
 Clone this repository beside your project. You can simply point an assistant to the relevant `SKILL.md` in this checkout. For [skill discovery](https://developers.openai.com/codex/skills/) use the installer from the checkout with Python 3.11 or later, standard library only. Choose one of these alternatives.
 
 ```sh
@@ -38,7 +96,7 @@ The installer copies skills into `.agents/skills/` under the selected directory 
 
 The installer refuses existing destinations. Avoid duplicate skill names across scopes. The installer leaves the paper's instructions, model defaults and manuscript untouched. Existing prompts pointing at [AGENTS.md](AGENTS.md) still route manuscript work to the writing skill. The individual role briefs live inside their skills.
 
-### Updating an earlier installation
+### Updating an earlier copy installation
 
 The exposition skill is now `mathematical-exposition`. Update existing prompts and both reader profiles (`tcs_argument` and `tcs_precision`) together with the skills. Retire the previous exposition directory after checking for local changes. Compare a fresh install in a temporary directory with the installed files. Preserve customizations and unrelated agents. After confirming the files belong to the earlier distribution, retire its obsolete profiles and replace the old typesetting brief `COPY_EDITOR.md` with `TYPESETTER.md`.
 
