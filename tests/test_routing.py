@@ -1,0 +1,104 @@
+"""Offline checks on the coordinator's assignments, independent of client discovery."""
+from pathlib import Path
+import re
+import tomllib
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILLS = ROOT / "skills"
+ROUTING = SKILLS / "tcs-writing/references/ROUTING.md"
+PROFILES = {p.stem: tomllib.loads(p.read_text())
+            for p in (ROOT / "profiles/codex").glob("*.toml")}
+
+
+def rows(path):
+    table = [line.strip("|").split("|") for line in path.read_text().splitlines()
+             if line.startswith("|")]
+    for row in table[2:]:
+        yield [cell.strip().replace("`", "") for cell in row]
+
+
+class Routing(unittest.TestCase):
+    def test_prompt_expectations_match_assignments(self):
+        assignments = {}
+        used = set()
+        for assignment, skill, profiles, conditions in rows(ROUTING):
+            self.assertNotIn(assignment, assignments)
+            assignments[assignment] = skill, profiles
+            if skill == "none":
+                self.assertEqual(profiles, "none")
+                continue
+            entry = (SKILLS / skill / "SKILL.md").read_text()
+            for profile in profiles.split(", "):
+                self.assertIn(profile, PROFILES)
+                self.assertIn(profile, entry)
+                used.add(profile)
+            for profile in re.findall(r"tcs_\w+", conditions):
+                self.assertIn(profile, PROFILES)
+        self.assertEqual(used, set(PROFILES))
+
+        exercised = set()
+        for prompt, assignment, skill, profiles, conditions in rows(ROOT / "tests/routing.md"):
+            with self.subTest(prompt=prompt):
+                self.assertEqual(assignments[assignment], (skill, profiles))
+                self.assertTrue(conditions)
+                exercised.add(assignment)
+        self.assertEqual(exercised, set(assignments))
+
+    def test_coordinator_and_agent_boundaries(self):
+        for name, profile in PROFILES.items():
+            with self.subTest(profile=name):
+                task = profile["developer_instructions"]
+                self.assertNotIn("SKILL.md", task)
+                briefs = re.findall(r"([a-z-]+/references/[A-Z_]+\.md)", task)
+                self.assertTrue(briefs)
+                for brief in briefs:
+                    self.assertTrue((SKILLS / brief).is_file(), brief)
+                self.assertIn("Do not delegate", task)
+        for path in SKILLS.rglob("*.md"):
+            for name in re.findall(r"\btcs_\w+", path.read_text()):
+                self.assertIn(name, PROFILES, path)
+
+    def test_modes_and_conditional_readers(self):
+        routes = {name: scope.lower() for name, _, _, scope in rows(ROUTING)}
+        self.assertIn("architecture mode", routes["Reconstruct from statements"])
+        self.assertIn("progression mode", routes["Assess motivation and order"])
+        for name in ("tcs_argument", "tcs_student"):
+            self.assertIn(name, routes["Find a simpler proof"])
+        self.assertIn("simplification", PROFILES["tcs_searcher"]["developer_instructions"])
+        self.assertIn("tcs_typesetter", PROFILES)
+        self.assertTrue({"tcs_architect", "tcs_simplifier", "tcs_copy_editor"}.isdisjoint(PROFILES))
+
+    def test_coordinator_assignments_reach_role_briefs(self):
+        # A standalone skill may refer to a sibling brief only as an optional
+        # resource. Check those paths in the complete distribution too.
+        for path in SKILLS.rglob("*.md"):
+            for ref in re.findall(r"`([a-z-]+/references/[A-Z_]+\.md)`", path.read_text()):
+                self.assertTrue((SKILLS / ref).is_file(), (path, ref))
+        student = (SKILLS / "tcs-writing/references/STUDENT.md").read_text()
+        self.assertIn("independent comparison", student)
+        self.assertIn("independent comparison", PROFILES["tcs_student"]["developer_instructions"])
+
+    def test_discovery_boundaries(self):
+        neighbors = {
+            "proof-search": ["mathematical-structure"],
+            "mathematical-structure": ["proof-search", "paper-narrative-review"],
+            "paper-narrative-review": ["mathematical-structure", "tcs-writing"],
+            "tcs-writing": ["paper-narrative-review", "mathematical-typesetting"],
+            "mathematical-typesetting": ["tcs-writing"],
+        }
+        for skill, others in neighbors.items():
+            entry = (SKILLS / skill / "SKILL.md").read_text()
+            self.assertIn("ROUTING.md", entry)
+            description = next(line for line in entry.splitlines() if line.startswith("description:"))
+            for other in others:
+                self.assertIn(other, description, skill)
+
+    def test_reading_cases_have_answers(self):
+        def numbers(name):
+            text = (ROOT / "tests" / name).read_text()
+            return [int(n) for n in re.findall(r"^(\d+)\. ", text, re.M)]
+
+        cases = numbers("cases.md")
+        self.assertEqual(cases, list(range(1, len(cases) + 1)))
+        self.assertEqual(cases, numbers("outcomes.md"))

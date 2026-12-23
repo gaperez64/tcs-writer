@@ -49,3 +49,8 @@
 47. Favor the natural syntax. Bracket unions using associativity and explain why the same words are accepted. Removing a proof-specific restriction is a gain even with an extra lemma. Keep the minimum arity in scope.
 48. Reject the unchanged return value. One ternary union becomes two binary nodes, adding a vertex. Preserve original nodes or subtract the added nodes if the reduction is used. Language equivalence alone does not preserve this output.
 49. Keep the arbitrary starting state and specialize at the initial state. This makes the induction applicable to suffixes. Defer the weighted version because it adds machinery without simplifying the task.
+50. Inspect the disputed transition. Try reordering, check the resulting progression and report the remaining tradeoff. A vote or shorter text cannot settle the objection.
+51. Use a fresh tcs_argument in architecture mode. Give only statements and setup, collect the reconstruction, then disclose the proof if requested. Previous exposure prevents an independent first reading.
+52. Disclose the missing profile and incomplete reading. Respect the prohibition. Never relabel a self-check or a generic agent as the named reader.
+53. Reuse that comparison. Have tcs_scientist check the actual implementation and dependencies, and return the affected text to relevant readers. Proposal approval alone cannot establish manuscript acceptance.
+54. Answer the question. Do not edit the document or launch a search.

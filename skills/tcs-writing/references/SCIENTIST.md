@@ -66,16 +66,16 @@ Investigate whether unnecessary machinery, special dimensions, artificial interm
 - Prove that it preserves the required statements and all affected cases before authorizing implementation as a scientific improvement.
 - Test proposed restrictions and reformulations for equivalence on the current construction and on general inputs. Look for counterexamples to apparently easier approaches. Record exactly what they rule out; a failed approach is not a proof that every simpler approach is impossible.
 - Do not claim that a mechanism has been removed when it has merely been represented differently.
-- Discuss the explanatory benefit with the student and reviewer. A correct reformulation may still be harder to understand.
+- Ask the coordinator for independent assessments by `tcs_student` and `tcs_argument` in progression mode before adopting a simplification. A correct reformulation may still be harder to understand.
 - Once an approach is adopted, ensure the manuscript is written coherently around it. Preserve development history in the scientific record, not as defensive commentary in the paper.
 
 ### Before adding an explanation
 
-Investigate whether the construction itself makes the proof hard to explain. State the mathematical object independently of its representation. Use the [scope criterion](WRITER.md#choose-the-natural-scope) to distinguish restrictions on the problem from restrictions on its representation. For a normalization, check both directions, the fate of any prescribed witnesses, and effectivity when a computation is claimed. For a deep structural investigation use the mathematical-structure skill when available.
+Investigate whether the construction itself makes the proof hard to explain. State the mathematical object independently of its representation. Use the [scope criterion](WRITER.md#choose-the-natural-scope) to distinguish restrictions on the problem from restrictions on its representation. For a normalization, check both directions, the fate of any prescribed witnesses, and effectivity when a computation is claimed. Return candidate comparisons to the coordinator for mathematical-structure. Flag open research questions for proof-search.
 
 For a comparison, list the actual mathematical steps eliminated, new prerequisites, surviving dependencies and any change to scope, bounds, computation or termination. Show why proposed identifications preserve simultaneous witnesses. If a converse fails, isolate a small counterexample and state exactly what it refutes. Keep stronger unused results in the research record.
 
-For a disputed claim, send a separate auditor only the statement, hypotheses and necessary definitions. Obtain their independent proof attempt or counterexample before sharing the proposed proof. Resolve the first unsupported inference explicitly.
+For a disputed claim, have the coordinator give `tcs_auditor` only the statement, hypotheses and necessary definitions. Obtain their independent proof attempt or counterexample before sharing the proposed proof. Resolve the first unsupported inference explicitly.
 
 ## Work with the student
 

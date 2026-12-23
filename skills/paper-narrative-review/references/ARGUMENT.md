@@ -1,4 +1,6 @@
-# Argument reading
+# Progression mode of `tcs_argument`
+
+Use the [motivation guidance](MOTIVATION.md). Read independently and return findings to the coordinator.
 
 Read as a person trying to discover why the proof takes this route. Use the prompts below privately. In the paper prefer a direct explanation or a better order.
 

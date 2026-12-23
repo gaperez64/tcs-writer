@@ -7,7 +7,7 @@ Use one passage at a time.
 3. **Precision.** “Call any subset of vertices a selection. Choose a selection S and count its vertices.” Is the terminology helpful?
 4. **Structure.** The previous proof recursed on finite rooted ordered trees. We now recurse on tasks consisting of a root and a finite ordered list of smaller tasks. The operations are unchanged. Assess the claimed elimination of tree structure.
 5. **Scientist.** “For each real x the set of matching witnesses is finite. Compute that set for all x. Thus membership at every rational input is decidable.” Evaluate the inference.
-6. **Architect.** A theorem concerning a graph uses a lemma about three arbitrary graphs, applied once with all three equal. Evaluate the generalization without seeing the proof.
+6. **Argument, architecture mode.** A theorem concerning a graph uses a lemma about three arbitrary graphs, applied once with all three equal. Evaluate the generalization without seeing the proof.
 7. **Auditor.** On a nonempty finite domain, every target has a predecessor. Does one source reach all targets in one step?
 8. **Argument.** “Why restrict to even lengths? Because adjacent symbols must be paired. Why pair them? Because each move consumes two symbols.” Suggest a direct revision.
 9. **Argument.** The main theorem proves decidability for all finite alphabets. A corollary handles binary alphabets. The abstract discusses only binary alphabets. Assess the emphasis.
@@ -51,3 +51,8 @@ Use one passage at a time.
 47. **Structure.** A note on regular expressions defines its inputs to exclude union nodes with more than two children solely because the induction handles two operands at a union. The only output required is an automaton recognizing the language. The author proposes accepting all finite unions of two or more operands and adding a short reduction. Assess the tradeoff.
 48. **Scientist.** The algorithm must report the number of vertices in the supplied expression tree. To simplify the input definition a writer proposes replacing every union of more than two operands by binary unions and returning the count for the transformed tree. Does this reduction suffice?
 49. **Writer.** A stronger lemma for arbitrary starting states lets a proof of acceptance from the initial state apply the induction hypothesis after reading a prefix. An additional version with edge weights needs a new algebraic structure and has no use later. Which belong in a short note on unweighted acceptance?
+50. **Comparison.** The auditor and student prefer the shorter derivation. The argument reader finds that the auxiliary construction is motivated only after its last use. Should we adopt it?
+51. **Argument.** The same reader has already seen the full proof. The author now wants an independent reconstruction from theorem statements. Can this reader supply it?
+52. **Coordinator.** A named argument reader is unavailable and the user prohibited substitutions. Can a generic reviewer be reported in its place?
+53. **Coordinator.** An approved comparison is followed by an integration request. The proof and dependencies are unchanged. Which work remains?
+54. **Coordinator.** The author asks only why a notation was introduced. You see a possible shorter argument. What may you do?

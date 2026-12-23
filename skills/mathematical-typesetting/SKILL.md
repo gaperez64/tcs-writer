@@ -1,12 +1,14 @@
 ---
 name: mathematical-typesetting
-description: Inspect rendered mathematical papers against their source for typographical and layout defects, and make only authorized layout repairs. Use for requested copy editing or page review, not ordinary proof or narrative questions.
+description: Build a specified mathematical document or inspect and repair its rendered typography and layout. For prose and vocabulary use tcs-writing. For how the proof reads use paper-narrative-review.
 ---
 
 # Inspect the rendered mathematics
 
-Read the [copy editor brief](references/COPY_EDITOR.md). Identify the source, rendering, audience, conventions, page budget and requested page range. Use the project's build. A request to inspect leaves the source unchanged.
+For a build alone use `tcs_build` with the [build brief](references/BUILD.md) and stop after reporting the artifact and diagnostics. For a layout or typography review use `tcs_typesetter` with the [typesetter brief](references/TYPESETTER.md). If a fresh rendering is needed, first arrange the authorized build. For other assignments consult `tcs-writing/references/ROUTING.md` when available.
+
+Identify the source, rendering, audience, conventions, page budget and requested page range. A request to inspect leaves the source unchanged.
 
 Inspect the rendered pages, verify each finding against the source and distinguish defects from preferences. If edits are requested, use the least intrusive correction that preserves meaning and respect the designated output. Escalate any change to wording or mathematics. Rebuild and check the affected rendering and dependencies.
 
-Report the revision, coverage, page locations, actual repairs, remaining issues and any rendering limitation. A log alone cannot establish visual quality.
+Report the actual profiles, any substitutions or unavailable checks, revision, coverage, page locations, actual repairs, remaining issues and any rendering limitation. A log alone cannot establish visual quality.

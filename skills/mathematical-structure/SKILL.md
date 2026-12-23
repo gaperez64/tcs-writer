@@ -1,16 +1,16 @@
 ---
 name: mathematical-structure
-description: Reconstruct a mathematical proof from its statements, audit its architecture before writing, or investigate genuine simplifications of objects and arguments. Use for structural questions and proof design, rather than line editing.
+description: Verify a supplied lemma, compare given proofs or reconstruct dependencies from statements alone. Use proof-search to discover a new argument and paper-narrative-review to assess the motivation or order of a written proof.
 ---
 
-# Examine the structure before expanding the text
+# Check supplied mathematics
 
-Identify the objective, source, reader and permitted scope. Separate a request for assessment from authorization to change a proof or manuscript. For a structural review read [the architect brief](references/ARCHITECT.md). For candidate simplifications also use [the mathematical checks](references/SIMPLIFICATION.md).
+Identify the objective, source, audience and permitted scope. When several tasks overlap consult `tcs-writing/references/ROUTING.md` if available. A request to invent a missing proof or find a new construction belongs to proof-search. Reviewing the motivation of existing prose belongs to paper-narrative-review.
 
-1. Extract the headings, definitions, statements, stated dependencies and main proof ideas. Preserve gaps and the author's order. For an independent reconstruction give only this material and the agreed prerequisites to a separate architect, without drafting history. Obtain their account before sharing the proposed explanation.
-2. Compare the reconstruction against the full proof. Trace the first missing dependency or misleading transition. Determine whether the defect concerns the mathematics, the order or the prose.
-3. For a proposed change verify affected hypotheses, witnesses, directions and applications. For a pivotal claim delegate an independent challenge where supported. Give the auditor the exact statement and hypotheses first. Obtain an independent proof attempt or counterexample before disclosing the proposed proof. Ask for the first unsupported implication. A timeout remains inconclusive.
-4. Before recommending a simplification, use the comparison in the proof-search audit brief when available. Otherwise pair the independent mathematical check with separate readings of the alternatives by an argument reviewer and a student. Ask where the need for each step becomes clear and what the student can reconstruct in order. Collect the readings before sharing verdicts.
-5. Return the central result in ordinary mathematical language, the route through the claims, the smallest justified changes and outstanding obligations. Distinguish what was independently checked. Report the effect on mathematics, reader effort and length separately.
+Choose the requested assignment. Keep assessment separate from authorization to edit.
 
-When only one context is available label the reconstruction as informed by that context. Leave the manuscript untouched unless editing was requested. If authorized to revise, preserve the baseline and compare the revised statements and proofs before expanding further.
+- **Architecture.** Give `tcs_argument` the [architecture brief](references/ARCHITECT.md), headings, definitions, statements, dependencies, brief main ideas and agreed prerequisites alone. Preserve gaps and order. Collect the reconstruction before sharing the proofs. Compare with the actual argument and locate the first missing dependency or misleading transition.
+- **Verification.** Give `tcs_auditor` the [auditor brief](references/AUDITOR.md) and the precise claim and assumptions. Obtain an independent proof attempt or counterexample before disclosing the proposed argument. Have the auditor check the written proof and downstream uses. A timeout remains inconclusive.
+- **Comparison.** Apply the [simplification criteria](references/SIMPLIFICATION.md) to the supplied alternatives. For a proposed mathematical change obtain the verification above and two separate readings. Use the comparison in `proof-search/references/AUDIT.md` if present, without launching a search. Give `tcs_argument` in progression mode and `tcs_student` in independent comparison mode the same arguments, affected uses and audience before describing the expected benefit. Ask where the purpose of the next step becomes clear and what the student can reconstruct in order. Collect findings independently before deciding. For a request explicitly limited to one perspective, report only that assessment.
+
+Return the result, evidence, smallest justified changes and open obligations. Separate mathematical work, reader effort and length. Report actual profiles, coverage and substitutions. With this skill alone use the briefs and assignments here. Label self-checks and disclose missing independent checks. For a revision preserve the baseline and recheck changed claims before expansion.

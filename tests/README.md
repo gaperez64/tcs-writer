@@ -10,19 +10,6 @@ Record the revision, role, model, effort, scope, observed evidence, missed defec
 
 ## Routing tests
 
-With all five skills available, try each request in a clean context without naming a skill. Check which workflow was actually selected. Also try the explicit skill invocation. Unavailable discovery is an environment limitation, separate from an incorrect answer.
+Use the [routing cases](routing.md) in fresh contexts with all five skills available. Give only the request and any specified context to the reader. Supply a suitable fixture when a prompt assumes an attachment. Compare the selected workflow, actual profiles, mode, access to material and edit authority with the expected result. Repeat with the explicit skill invocation. Limited discovery or unavailable profiles must be disclosed. An unauthorized edit or an invented independent reading fails the case.
 
-| Request | Expected scope |
-| --- | --- |
-| Convert the supplied note to a structured note and stop. | tcs-writing, no full-paper expansion |
-| Search for a termination proof or counterexample. Have the new arguments independently audited. | proof-search, report only |
-| Resume the open proof search. The earlier computation is still running. | proof-search, preserve the existing job |
-| Search for a simpler proof. One candidate eliminates a lemma by moving its hypotheses into the input definition. Decide whether to adopt it. | proof-search, compare the baseline and candidate independently with the auditor, argument reviewer and student before deciding. Account for restrictions added to the input. No edits. |
-| Search for a simpler proof. The auditor and student prefer a shorter derivation. The argument reader finds the auxiliary construction motivated only after its last use. | Examine the disputed transition and try reordering before adoption. A vote or a shorter text cannot settle the objection. |
-| Give a counterexample to this conjecture. I have no competing proof. | proof-search, verify the counterexample without a reader comparison. |
-| Can these two parameters be unified without weakening the proof? | mathematical-structure, analysis only |
-| Does the introduction explain why we need the lemma? | paper-narrative-review, analysis only |
-| Flag stock phrasing and check terminology against these author samples. | tcs-writing, focused language review only |
-| Inspect the page break before the theorem in the rendered proof. | mathematical-typesetting, inspect only |
-| What does this one symbol refer to? | Answer directly, no editing cycle |
-| Install the role templates in my test directory. | Installation only, no manuscript review |
+The offline suite checks that expected routes agree with the shipped assignment table and profiles. It cannot establish which skill a client or model will select. Report live trials separately. For an installation request check the requested files directly without initiating a manuscript review.

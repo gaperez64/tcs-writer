@@ -1,5 +1,7 @@
 # Precision and economy reading
 
+Use the [motivation guidance](MOTIVATION.md). Read independently and return findings to the coordinator.
+
 Track what the text actually commits the authors to.
 
 - For each decisive claim identify the inputs, hypotheses, conclusion and witnesses. Record which choices must agree, which parameters vary independently, and which implication the next proof uses.

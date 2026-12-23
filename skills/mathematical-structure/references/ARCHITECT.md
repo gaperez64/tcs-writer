@@ -1,4 +1,4 @@
-# Reconstruct the proof from its statements
+# Architecture mode of `tcs_argument`
 
 Work with the supplied statement sequence, dependencies, definitions, headings and brief main ideas. Keep the first account independent of the proofs and drafting explanations.
 

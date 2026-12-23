@@ -16,7 +16,7 @@ def agent_text(path, profile):
         reduced = {"max": "xhigh", "xhigh": "high"}.get(effort, effort)
         text = text.replace(f'model_reasoning_effort = "{effort}"',
                             f'model_reasoning_effort = "{reduced}"')
-        if config["name"] == "tcs_copy_editor":
+        if config["name"] == "tcs_typesetter":
             text = text.replace('model = "gpt-6.3-astra"', 'model = "gpt-6.2-sol"')
     return text
 

@@ -8,4 +8,4 @@ Run `python3 -B -m unittest discover -s tests` from the checkout. See [the evalu
 
 ## Using this checkout for a manuscript
 
-When asked to follow this file for a writing task, follow the [writing workflow](skills/tcs-writing/SKILL.md) and the user's scope. For an individual review use the relevant [skill](README.md#choose-a-workflow). Keep maintenance separate from manuscript work. A question about a passage authorizes discussion only.
+When asked to follow this file for a writing task, follow the [writing workflow](skills/tcs-writing/SKILL.md) and the user's scope. For a focused task use the [assignment table](skills/tcs-writing/references/ROUTING.md) to select the skill and named profiles. Keep maintenance separate from manuscript work. A question about a passage authorizes discussion only.

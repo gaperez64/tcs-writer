@@ -114,7 +114,7 @@ class Distribution(unittest.TestCase):
         skills = self.project / ".agents" / "skills"
         self.assertEqual(contents(skills), contents(ROOT / "skills"))
         files = list(agents.glob("*.toml"))
-        self.assertEqual(len(files), 13)
+        self.assertEqual(len(files), 11)
         for path in files:
             data = tomllib.loads(path.read_text())
             self.assertEqual(data["name"], path.stem)
@@ -127,7 +127,7 @@ class Distribution(unittest.TestCase):
                                  path.read_bytes())
             else:
                 self.assertIn(data["model_reasoning_effort"], {"xhigh", "high", "medium"})
-                if path.stem == "tcs_copy_editor":
+                if path.stem == "tcs_typesetter":
                     self.assertEqual(data["model"], "gpt-6.2-sol")
 
     def test_proof_search_profiles(self):
@@ -139,8 +139,9 @@ class Distribution(unittest.TestCase):
                 reader_effort = "xhigh" if profile == "research" else "high"
                 for role, brief, expected_effort in (
                     ("tcs_searcher", "proof-search/references/SEARCH.md", effort),
-                    ("tcs_auditor", "mathematical-structure/SKILL.md", effort),
+                    ("tcs_auditor", "mathematical-structure/references/AUDITOR.md", effort),
                     ("tcs_argument", "paper-narrative-review/references/ARGUMENT.md", reader_effort),
+                    ("tcs_argument", "mathematical-structure/references/ARCHITECT.md", reader_effort),
                     ("tcs_student", "tcs-writing/references/STUDENT.md", reader_effort),
                 ):
                     path = directory / ".codex" / "agents" / (role + ".toml")

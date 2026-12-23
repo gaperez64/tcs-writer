@@ -14,6 +14,8 @@ Read a few comparable passages from the supplied papers, preferably by the same 
 4. **Names and referents.** Apply the [terminology rule](WRITER.md#definitions-both-directions-are-mandatory) to informal explanations too. Try replacing a new metaphor with the existing term or formula. If “these data” could refer to several objects, name the one the next step needs. Preserve genuine technical uses.
 5. **Consistency.** Check parallel passages, headings, captions, examples and cross-references within scope. Resolve inconsistent synonyms for a single operation. Keep distinctions that affect meaning. Leave quoted text, titles, identifiers and formal names intact.
 
+For a shorthand such as “the remaining cases”, distinguish an untreated case, a failed sufficient condition, failure of a construction and impossibility of the desired result. Check negatives and the scope of “can”, “must” and “only”. Match subjects to predicates, especially for entries versus pairs and objects versus their images. Check analogous uses throughout the assigned scope, including ordinary verbs with reserved technical meanings.
+
 These are prompts for judgment. Avoid global substitutions and quotas. Preserve a precise passage that already reads naturally. Never delete a hypothesis, scope restriction, exception or dependency when removing a verbal hedge. For instance, “with one qualification, the bound holds only for fixed k” can become “the bound holds only for fixed k”. Preserve “only” when it asserts necessity. Refer questionable changes in mathematical meaning to the scientist.
 
 ## Return the smallest useful repairs

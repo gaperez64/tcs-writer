@@ -8,13 +8,13 @@ A **skill** is a procedure for a task. A **role** describes the responsibility o
 
 | Skill | Use |
 | --- | --- |
-| [tcs-writing](skills/tcs-writing/SKILL.md) | Coordinate a staged draft or a manuscript review. Read the [stages](skills/tcs-writing/references/STAGES.md) and [project brief](skills/tcs-writing/references/PROJECT-BRIEF.md). |
-| [proof-search](skills/proof-search/SKILL.md) | Pursue an open proof, counterexample or new construction through independent searches and adversarial checks. |
-| [mathematical-structure](skills/mathematical-structure/SKILL.md) | Reconstruct the proof from statements or test whether a proposed simplification removes mathematical work. |
-| [paper-narrative-review](skills/paper-narrative-review/SKILL.md) | Read for progression and precision independently. Review only, or revise when asked. |
-| [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Inspect source and rendered pages together. |
+| [proof-search](skills/proof-search/SKILL.md) | Find a new argument, construction or counterexample. |
+| [mathematical-structure](skills/mathematical-structure/SKILL.md) | Reconstruct from statements, verify a claim or compare supplied arguments. |
+| [paper-narrative-review](skills/paper-narrative-review/SKILL.md) | Assess progression, motivation and precision in a written argument. |
+| [tcs-writing](skills/tcs-writing/SKILL.md) | Write in [stages](skills/tcs-writing/references/STAGES.md), coordinate manuscript review or request a specific student, referee or language reading. |
+| [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Build an artifact or inspect source and rendered pages together. |
 
-Before adopting a mathematical simplification, [compare it with the current proof](skills/proof-search/references/AUDIT.md#compare-simplifications-before-adoption). The proof auditor checks validity, the argument reviewer follows the mathematical motivation, and the student tests what a reader can reconstruct at each step.
+Use the [assignment table](skills/tcs-writing/references/ROUTING.md) for required profiles, optional checks and ambiguous requests. A question about a passage normally calls for an answer alone. A [comparison before adoption](skills/proof-search/references/AUDIT.md#compare-simplifications-before-adoption) separates proof validity, mathematical motivation and what the reader can reconstruct.
 
 ## Install
 
@@ -34,13 +34,27 @@ python3 install.py --project ../other-paper paper-narrative-review
 python3 install.py --user
 ```
 
-The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies thirteen role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
+The installer copies skills into `.agents/skills/` under the selected directory or home. Omit `--profile` to keep existing agent settings. With the full collection, `--profile research` or `--profile routine` also copies eleven role files to `.codex/agents/`. See [models and effort](MODELS.md). Start a new session in the project and check the skills and agents available there. For a single skill, copying its folder manually also works.
 
-The installer refuses existing destinations. For an update, preview in an empty directory, compare with local changes, and back up or move the previous copies before reinstalling. Avoid duplicate skill names across scopes. The installer leaves the paper's instructions, model defaults and manuscript untouched. Existing prompts pointing at [AGENTS.md](AGENTS.md) still route manuscript work to the writing skill. The role files now live inside their skills.
+The installer refuses existing destinations. Avoid duplicate skill names across scopes. The installer leaves the paper's instructions, model defaults and manuscript untouched. Existing prompts pointing at [AGENTS.md](AGENTS.md) still route manuscript work to the writing skill. The individual role briefs live inside their skills.
 
-To add proof search to an existing four-skill research installation, run `python3 install.py --project ../paper proof-search` and copy just [tcs_searcher.toml](profiles/codex/tcs_searcher.toml) into the project's `.codex/agents/` if absent. The existing auditor profile serves both independent readers.
+### Updating an earlier installation
+
+The five skill names are unchanged. Update the skills and profiles together. Compare a fresh install in a temporary directory with the installed files. Preserve customizations and unrelated agents. After confirming the files belong to the earlier distribution, retire its obsolete profiles and replace the old typesetting brief `COPY_EDITOR.md` with `TYPESETTER.md`.
+
+| Old profile | Current assignment |
+| --- | --- |
+| `tcs_architect` | `tcs_argument` in architecture mode, with statements only |
+| `tcs_simplifier` | `tcs_searcher` with the simplification assignment |
+| `tcs_copy_editor` | `tcs_typesetter` for rendered mathematics |
+
+For an ordinary argument reading use `tcs_argument` in progression mode. A missing profile or unavailable delegation must be disclosed. Individual skills can still be installed without profiles.
 
 ## First requests
+
+> Use $mathematical-structure to compare these supplied proofs. Ask `tcs_auditor` to verify them, `tcs_argument` to compare their progression and `tcs_student` to reconstruct each. Report before editing.
+
+> Use $paper-narrative-review for `tcs_argument` alone. Identify the first point at which the next choice lacks motivation.
 
 > Use $proof-search for a full round. Find a direct termination argument or a counterexample to the proposed bound. Keep the hypotheses fixed, have the pivotal claims independently checked and leave the manuscript unchanged.
 
@@ -48,15 +62,15 @@ To add proof search to an existing four-skill research installation, run `python
 
 > Use $tcs-writing to turn note.tex into structured.tex. Stop at the structured note. Preserve the order and flag missing arguments. Leave note.tex intact.
 
-> Use $paper-narrative-review to assess the introduction against the proofs. Give me independent argument and precision readings. Do not edit.
+> Use $paper-narrative-review to assess the introduction against the proofs. Give me independent readings from `tcs_argument` in progression mode and `tcs_precision`. Do not edit.
 
-> Use $tcs-writing for a complete review of this paper with a scientist, an independent student and an adversarial reviewer. Use the supplied project brief.
+> Use $tcs-writing for a complete review of this paper with `tcs_scientist`, independent `tcs_student` and `tcs_reviewer`, followed by `tcs_language_editor`. Use the supplied project brief.
 
 > Use $tcs-writing for a language edit of Section 3. Flag stock phrasing and check vocabulary against the supplied samples. Report suggestions only.
 
 > Use $mathematical-typesetting to inspect the rendered pages around the changed theorem. Report layout problems only.
 
-The [worked sequence](examples/staged-writing.md) shows when to stop and what to provide to each reader. The shared writing standards are in [WRITER.md](skills/tcs-writing/references/WRITER.md). See the [scientist](skills/tcs-writing/references/SCIENTIST.md), [student](skills/tcs-writing/references/STUDENT.md), [reviewer](skills/tcs-writing/references/REVIEWER.md), [language editor](skills/tcs-writing/references/LANGUAGE_EDITOR.md) and [copy editor](skills/mathematical-typesetting/references/COPY_EDITOR.md) briefs for their respective checks.
+The [worked sequence](examples/staged-writing.md) shows when to stop and what to provide to each reader. The shared writing standards are in [WRITER.md](skills/tcs-writing/references/WRITER.md). The [profile files](profiles/codex) identify the brief to give each reader. The coordinator uses the skill entry points.
 
 ## Maintenance
 

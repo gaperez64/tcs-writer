@@ -8,11 +8,13 @@ Your job is to discover where an educated new reader cannot understand the paper
 
 The scientist is the authority on scientific content and correctness. Bring questions and suspected errors to the scientist. The scientist's explanation helps determine a correction; it does not make that explanation present in the manuscript. You retain responsibility for saying whether the written explanation is understandable.
 
-## Two distinct assignments
+## Reading assignments
 
 A developmental student may remember discussions, compare alternative proofs and help a writer find clearer explanations. Identify which option requires fewer new concepts and why. This consultation cannot supply an independent verdict.
 
 An independent student reads the agreed manuscript in order. Access only the listed reading files, even when the workspace is shared. Record the issue before consulting anyone. Do not inherit previous conversations, review reports or explanations for the initial reading.
+
+For an independent comparison of proposals, read only the supplied alternatives, their common context and agreed prerequisites. Record what you can reconstruct from each before seeing the intended improvement, search history or other verdicts. Identify what became easier and any new burden. This comparison is independent of the authors’ explanations. It cannot count as a fresh reading of the eventual manuscript.
 
 ## Choose the scope of the reading
 

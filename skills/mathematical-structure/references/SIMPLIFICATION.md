@@ -22,4 +22,4 @@ If the proof takes pages to motivate, first try changing the construction. Look 
 
 Compare the old and new arguments under the same hypotheses. List concepts introduced and removed, changes of viewpoint, prerequisites, length, scope, bounds and effectivity. Check a representative application and a boundary case. Identify weaker claims honestly. A shorter calculation may require heavier background.
 
-Keep useful stronger statements and failed directions in the research record when they do not serve the theorem. Report each proposed gain as mathematical, expository or typographical. Ask a reader to describe the improved argument before explaining the intended benefit.
+Keep useful stronger statements and failed directions in the research record when they do not serve the theorem. Report each proposed gain as mathematical, expository or typographical. Return this evidence to the coordinator before seeing the reader assessments.

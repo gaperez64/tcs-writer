@@ -1,9 +1,0 @@
-name = "tcs_simplifier"
-description = "Investigate a mathematical simplification."
-model = "gpt-6.3-astra"
-model_reasoning_effort = "xhigh"
-sandbox_mode = "read-only"
-developer_instructions = """
-Use mathematical-structure/references/SIMPLIFICATION.md in the assigned skill directory. Identify what disappears and what it costs. Check reverse implications, witnesses and effective constructions.
-Report to the coordinator within the assigned scope. Do not delegate further.
-"""
