@@ -10,7 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 NAMES = {"mathematical-structure", "mathematical-typesetting",
-         "paper-narrative-review", "proof-search", "tcs-writing"}
+         "mathematical-exposition", "proof-search", "tcs-writing"}
 
 
 def links(path):
@@ -87,6 +87,18 @@ class Distribution(unittest.TestCase):
             self.assertEqual(contents(dest), contents(ROOT / "skills" / name))
         self.assertFalse((self.project / ".codex").exists())
 
+    def test_exposition_skill_and_reader_profiles(self):
+        self.install("mathematical-exposition")
+        skills = self.project / ".agents" / "skills"
+        self.assertEqual([p.name for p in skills.iterdir()], ["mathematical-exposition"])
+        for reader, brief in (("tcs_argument", "ARGUMENT.md"),
+                              ("tcs_precision", "PRECISION.md")):
+            path = ROOT / "profiles" / "codex" / (reader + ".toml")
+            task = tomllib.loads(path.read_text())["developer_instructions"]
+            target = "mathematical-exposition/references/" + brief
+            self.assertIn(target, task)
+            self.assertTrue((skills / target).is_file())
+
     def test_preview_and_invalid_input(self):
         baseline = contents(self.project)
         self.install("--dry-run", "--profile", "research")
@@ -140,7 +152,7 @@ class Distribution(unittest.TestCase):
                 for role, brief, expected_effort in (
                     ("tcs_searcher", "proof-search/references/SEARCH.md", effort),
                     ("tcs_auditor", "mathematical-structure/references/AUDITOR.md", effort),
-                    ("tcs_argument", "paper-narrative-review/references/ARGUMENT.md", reader_effort),
+                    ("tcs_argument", "mathematical-exposition/references/ARGUMENT.md", reader_effort),
                     ("tcs_argument", "mathematical-structure/references/ARCHITECT.md", reader_effort),
                     ("tcs_student", "tcs-writing/references/STUDENT.md", reader_effort),
                 ):

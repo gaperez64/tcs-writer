@@ -1,6 +1,6 @@
 # Maintaining tcs-writer
 
-For harness changes work on this repository alone. Leave manuscripts, private review records and research history in the author's project. Preserve the detailed role criteria when reorganizing the files. Keep each rule in one place, link to it and check callers after a move. Keep names of people, author samples and project details out of the narrative skill.
+For harness changes work on this repository alone. Leave manuscripts, private review records and research history in the author's project. Preserve the detailed role criteria when reorganizing the files. Keep each rule in one place, link to it and check callers after a move. Keep names of people, author samples and project details out of the mathematical-exposition skill.
 
 Keep each skill usable on its own. Give it a short entry point and load only relevant references. Keep model choices in profiles. Preserve the default first-year audience for full papers and the distinction between a continuing scientist and an independent reader. Include a behavioral example for each new recurring failure, with a good control where appropriate.
 

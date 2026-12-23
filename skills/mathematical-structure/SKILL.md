@@ -1,11 +1,11 @@
 ---
 name: mathematical-structure
-description: Verify a supplied lemma, compare given proofs or reconstruct dependencies from statements alone. Use proof-search to discover a new argument and paper-narrative-review to assess the motivation or order of a written proof.
+description: Verify a supplied lemma, compare given proofs or reconstruct dependencies from statements alone. Use proof-search to discover a new argument and mathematical-exposition to assess the motivation or order of a written proof.
 ---
 
 # Check supplied mathematics
 
-Identify the objective, source, audience and permitted scope. When several tasks overlap consult `tcs-writing/references/ROUTING.md` if available. A request to invent a missing proof or find a new construction belongs to proof-search. Reviewing the motivation of existing prose belongs to paper-narrative-review.
+Identify the objective, source, audience and permitted scope. When several tasks overlap consult `tcs-writing/references/ROUTING.md` if available. A request to invent a missing proof or find a new construction belongs to proof-search. Reviewing the motivation of existing prose belongs to mathematical-exposition.
 
 Choose the requested assignment. Keep assessment separate from authorization to edit.
 

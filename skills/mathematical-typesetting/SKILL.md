@@ -1,6 +1,6 @@
 ---
 name: mathematical-typesetting
-description: Build a specified mathematical document or inspect and repair its rendered typography and layout. For prose and vocabulary use tcs-writing. For how the proof reads use paper-narrative-review.
+description: Build a specified mathematical document or inspect and repair its rendered typography and layout. For prose and vocabulary use tcs-writing. For how the proof reads use mathematical-exposition.
 ---
 
 # Inspect the rendered mathematics

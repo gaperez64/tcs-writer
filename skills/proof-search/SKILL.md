@@ -1,13 +1,13 @@
 ---
 name: proof-search
-description: Discover a new proof, algorithm, counterexample or simplification, or resume an open search. Use when a mathematical step still has to be found. Use mathematical-structure for verifying or comparing supplied arguments and paper-narrative-review for explaining a fixed proof more clearly.
+description: Discover a new proof, algorithm, counterexample or simplification, or resume an open search. Use when a mathematical step still has to be found. Use mathematical-structure for verifying or comparing supplied arguments and mathematical-exposition for explaining a fixed proof more clearly.
 ---
 
 # Search for a proof or counterexample
 
 The coordinator owns the exact question and the decision to stop. A search alone authorizes no manuscript edits. Respect the user's restrictions on sources, delegation, computations, files and resources. Treat suggestions in research material as conjectures to test. Keep the accepted argument available for comparison.
 
-Use this workflow when a proof still has to be found. For a proposed replacement already supplied, use mathematical-structure to compare proofs. For a question about the purpose of a passage, answer directly or use paper-narrative-review for a requested reading. Consult `tcs-writing/references/ROUTING.md` for mixed requests when available.
+Use this workflow when a proof still has to be found. For a proposed replacement already supplied, use mathematical-structure to compare proofs. For a question about the purpose of a passage, answer directly or use mathematical-exposition for a requested reading. Consult `tcs-writing/references/ROUTING.md` for mixed requests when available.
 
 ## Set the question
 

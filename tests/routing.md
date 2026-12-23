@@ -15,10 +15,11 @@ Use the request column alone for a live trial. The expected skill and required p
 | Is this really a simplification? Here are the two arguments. | Compare supplied proofs | mathematical-structure | tcs_auditor, tcs_argument, tcs_student | Separate mathematical work, motivation and reader effort. |
 | Reconstruct the proof from these theorem statements alone. | Reconstruct from statements | mathematical-structure | tcs_argument | Architecture mode. Withhold proofs. |
 | Independently check the proposed lemma. | Verify a supplied lemma | mathematical-structure | tcs_auditor | Statement and dependencies before the derivation. |
-| Have the argument reviewer assess Section 3. | Assess motivation and order | paper-narrative-review | tcs_argument | Progression mode. Give the written argument and necessary context. |
-| Does the introduction make the need for the lemma clear? | Assess motivation and order | paper-narrative-review | tcs_argument | Check the introduction against the actual use. |
-| Can we dispense with this definition? It seems to be an alias for an existing formula. Assess the terminology only. | Check precision or redundant concepts | paper-narrative-review | tcs_precision | Test for distinct meanings. No new proof. |
-| Review motivation and mathematical precision across the note. | Review the whole narrative | paper-narrative-review | tcs_argument, tcs_precision | Collect reports before sharing them. |
+| Have the argument reviewer assess Section 3. | Assess motivation and order | mathematical-exposition | tcs_argument | Progression mode. Give the written argument and necessary context. |
+| Does the introduction make the need for the lemma clear? | Assess motivation and order | mathematical-exposition | tcs_argument | Check the introduction against the actual use. |
+| Can we dispense with this definition? It seems to be an alias for an existing formula. Assess the terminology only. | Check precision or redundant concepts | mathematical-exposition | tcs_precision | Test for distinct meanings. No new proof. |
+| Use $mathematical-exposition for the argument reviewer alone. | Assess motivation and order | mathematical-exposition | tcs_argument | Read in progression mode. No second reader or proof search. |
+| Review motivation and mathematical precision across the note. | Review the full mathematical exposition | mathematical-exposition | tcs_argument, tcs_precision | Collect reports before sharing them. |
 | Have the student compare these proofs. | Ask for a student reading | tcs-writing | tcs_student | Independent comparison only. No verdict on validity or final manuscript acceptance. |
 | Check stock phrases and authorial vocabulary against my writing samples. | Review language and authorial idiom | tcs-writing | tcs_language_editor | Give recommendations only. |
 | Convert the supplied note to a structured note and stop. | Structure a note | tcs-writing | tcs_scientist, tcs_argument, tcs_writer, tcs_auditor | Architecture mode. Write the requested note only. |

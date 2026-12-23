@@ -14,9 +14,9 @@ The profiles in the third column are required for the stated assignment when del
 | Compare supplied proofs | `mathematical-structure` | `tcs_auditor`, `tcs_argument`, `tcs_student` | Check the mathematics, progression and reconstruction separately. |
 | Reconstruct from statements | `mathematical-structure` | `tcs_argument` | Architecture mode. Obtain the reconstruction before disclosing proofs. |
 | Verify a supplied lemma | `mathematical-structure` | `tcs_auditor` | Give the statement and dependencies first. |
-| Assess motivation and order | `paper-narrative-review` | `tcs_argument` | Progression mode. Read in order, including the proof. |
-| Check precision or redundant concepts | `paper-narrative-review` | `tcs_precision` | Check meanings, witnesses and uses in the existing text. |
-| Review the whole narrative | `paper-narrative-review` | `tcs_argument`, `tcs_precision` | Independent progression and precision readings. |
+| Assess motivation and order | `mathematical-exposition` | `tcs_argument` | Progression mode. Read in order, including the proof. |
+| Check precision or redundant concepts | `mathematical-exposition` | `tcs_precision` | Check meanings, witnesses and uses in the existing text. |
+| Review the full mathematical exposition | `mathematical-exposition` | `tcs_argument`, `tcs_precision` | Independent progression and precision readings. |
 | Ask for a student reading | `tcs-writing` | `tcs_student` | Specify developmental reading, independent comparison or independent manuscript reading. |
 | Review language and authorial idiom | `tcs-writing` | `tcs_language_editor` | Use agreed samples. Give recommendations only. |
 | Structure a note | `tcs-writing` | `tcs_scientist`, `tcs_argument`, `tcs_writer`, `tcs_auditor` | Architecture mode, then verify the structured proof. Stop at the agreed stage. |

@@ -1,5 +1,5 @@
 ---
-name: paper-narrative-review
+name: mathematical-exposition
 description: Assess or revise the progression, motivation, precision and conceptual economy of an existing mathematical exposition. Use mathematical-structure for validity or comparison of proofs, proof-search for a new proof and tcs-writing for authorial idiom or a full referee review.
 ---
 
@@ -13,7 +13,7 @@ If the assignment is ambiguous, consult `tcs-writing/references/ROUTING.md` when
 
 - Motivation, a change of goal or the order of the proof requires `tcs_argument` in [progression mode](references/ARGUMENT.md). A statement-only reconstruction belongs to mathematical-structure.
 - Precise meaning, redundant notation or unnecessary terminology requires `tcs_precision` for the [precision reading](references/PRECISION.md).
-- For a full narrative review assign both readers independently. A focused request needs only the requested reading. Give the agreed materials and [motivation guidance](references/MOTIVATION.md). Collect reports before sharing conclusions. Disclose missing profiles and any substitutions. Local checks cannot supply independent verdicts.
+- For a full review of the mathematical exposition assign both readers independently. A focused request needs only the requested reading. Give the agreed materials and [motivation guidance](references/MOTIVATION.md). Collect reports before sharing conclusions. Disclose missing profiles and any substitutions. Local checks cannot supply independent verdicts.
 
 Ask for the first failing passage, its location, what the reader could know there, the consequence, and the smallest justified repair. Preserve passages that work. Separate mathematical doubt, missing explanation and stylistic preference. A new mathematical argument needs verification before adoption.
 

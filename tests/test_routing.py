@@ -82,9 +82,9 @@ class Routing(unittest.TestCase):
     def test_discovery_boundaries(self):
         neighbors = {
             "proof-search": ["mathematical-structure"],
-            "mathematical-structure": ["proof-search", "paper-narrative-review"],
-            "paper-narrative-review": ["mathematical-structure", "tcs-writing"],
-            "tcs-writing": ["paper-narrative-review", "mathematical-typesetting"],
+            "mathematical-structure": ["proof-search", "mathematical-exposition"],
+            "mathematical-exposition": ["mathematical-structure", "tcs-writing"],
+            "tcs-writing": ["mathematical-exposition", "mathematical-typesetting"],
             "mathematical-typesetting": ["tcs-writing"],
         }
         for skill, others in neighbors.items():

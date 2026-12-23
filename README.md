@@ -10,7 +10,7 @@ A **skill** is a procedure for a task. A **role** describes the responsibility o
 | --- | --- |
 | [proof-search](skills/proof-search/SKILL.md) | Find a new argument, construction or counterexample. |
 | [mathematical-structure](skills/mathematical-structure/SKILL.md) | Reconstruct from statements, verify a claim or compare supplied arguments. |
-| [paper-narrative-review](skills/paper-narrative-review/SKILL.md) | Assess progression, motivation and precision in a written argument. |
+| [mathematical-exposition](skills/mathematical-exposition/SKILL.md) | Assess progression, motivation and precision in a written argument. |
 | [tcs-writing](skills/tcs-writing/SKILL.md) | Write in [stages](skills/tcs-writing/references/STAGES.md), coordinate manuscript review or request a specific student, referee or language reading. |
 | [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Build an artifact or inspect source and rendered pages together. |
 
@@ -28,7 +28,7 @@ python3 install.py --project ../paper --profile research --dry-run
 python3 install.py --project ../paper --profile research
 
 # Install only one skill in another project.
-python3 install.py --project ../other-paper paper-narrative-review
+python3 install.py --project ../other-paper mathematical-exposition
 
 # Install all skills for your account, without custom agents.
 python3 install.py --user
@@ -40,7 +40,7 @@ The installer refuses existing destinations. Avoid duplicate skill names across 
 
 ### Updating an earlier installation
 
-The five skill names are unchanged. Update the skills and profiles together. Compare a fresh install in a temporary directory with the installed files. Preserve customizations and unrelated agents. After confirming the files belong to the earlier distribution, retire its obsolete profiles and replace the old typesetting brief `COPY_EDITOR.md` with `TYPESETTER.md`.
+The exposition skill is now `mathematical-exposition`. Update existing prompts and both reader profiles (`tcs_argument` and `tcs_precision`) together with the skills. Retire the previous exposition directory after checking for local changes. Compare a fresh install in a temporary directory with the installed files. Preserve customizations and unrelated agents. After confirming the files belong to the earlier distribution, retire its obsolete profiles and replace the old typesetting brief `COPY_EDITOR.md` with `TYPESETTER.md`.
 
 | Old profile | Current assignment |
 | --- | --- |
@@ -54,7 +54,7 @@ For an ordinary argument reading use `tcs_argument` in progression mode. A missi
 
 > Use $mathematical-structure to compare these supplied proofs. Ask `tcs_auditor` to verify them, `tcs_argument` to compare their progression and `tcs_student` to reconstruct each. Report before editing.
 
-> Use $paper-narrative-review for `tcs_argument` alone. Identify the first point at which the next choice lacks motivation.
+> Use $mathematical-exposition for `tcs_argument` alone. Identify the first point at which the next choice lacks motivation.
 
 > Use $proof-search for a full round. Find a direct termination argument or a counterexample to the proposed bound. Keep the hypotheses fixed, have the pivotal claims independently checked and leave the manuscript unchanged.
 
@@ -62,7 +62,7 @@ For an ordinary argument reading use `tcs_argument` in progression mode. A missi
 
 > Use $tcs-writing to turn note.tex into structured.tex. Stop at the structured note. Preserve the order and flag missing arguments. Leave note.tex intact.
 
-> Use $paper-narrative-review to assess the introduction against the proofs. Give me independent readings from `tcs_argument` in progression mode and `tcs_precision`. Do not edit.
+> Use $mathematical-exposition to assess the introduction against the proofs. Give me independent readings from `tcs_argument` in progression mode and `tcs_precision`. Do not edit.
 
 > Use $tcs-writing for a complete review of this paper with `tcs_scientist`, independent `tcs_student` and `tcs_reviewer`, followed by `tcs_language_editor`. Use the supplied project brief.
 

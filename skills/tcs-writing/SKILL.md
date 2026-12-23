@@ -1,6 +1,6 @@
 ---
 name: tcs-writing
-description: Write or revise a TCS manuscript in stages, coordinate a full review, or request a student, referee or language reading. Use paper-narrative-review for motivation and precision, mathematical-structure to check supplied mathematics, proof-search for discovery and mathematical-typesetting for layout.
+description: Write or revise a TCS manuscript in stages, coordinate a full review, or request a student, referee or language reading. Use mathematical-exposition for motivation and precision, mathematical-structure to check supplied mathematics, proof-search for discovery and mathematical-typesetting for layout.
 ---
 
 # Coordinate mathematical writing
@@ -25,7 +25,7 @@ For a structured note start with `tcs_scientist`, `tcs_argument` in architecture
 
 For a new pivotal claim have `tcs_auditor` first attempt the precise claim from its hypotheses, then inspect the proof. Before integrating a simplification use mathematical-structure to compare supplied arguments, or reuse the proof-search comparison. With this skill alone ask `tcs_auditor` to verify the mathematics, `tcs_argument` in progression mode to compare motivation and `tcs_student` to reconstruct both versions independently. Report missing checks and any substitutions.
 
-A full narrative pass and a layout review are optional. When requested use paper-narrative-review and mathematical-typesetting respectively. Record confirmed terminology preferences in the project brief when authorized.
+A full review of the exposition and a layout review are optional. When requested use mathematical-exposition and mathematical-typesetting respectively. Record confirmed terminology preferences in the project brief when authorized.
 
 ## Coordinate a revision
 
