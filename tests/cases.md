@@ -56,3 +56,6 @@ Use one passage at a time.
 52. **Coordinator.** A named argument reader is unavailable and the user prohibited substitutions. Can a generic reviewer be reported in its place?
 53. **Coordinator.** An approved comparison is followed by an integration request. The proof and dependencies are unchanged. Which work remains?
 54. **Coordinator.** The author asks only why a notation was introduced. You see a possible shorter argument. What may you do?
+55. **Student.** The text has defined the left quotient $u^{-1}L$. With $L$ fixed it writes “Put $Q(u)=u^{-1}L$. Fix words $s,t$ and put $X=Q(s)$ and $Y=Q(t)$.” The next paragraph uses $X$ and $Y$ four times to compare the two quotients, ending with $X=Y$. No calculation is longer than $a^{-1}X=a^{-1}Y$. Which notation would you recommend?
+56. **Precision.** A proof defines $C(U)=\{v:\text{some }u\in U\text{ reaches }v\text{ by zero or more silent steps}\}$. It derives $C(C(U))=C(U)$ and uses $C$ before and after each input transition. A reviewer would expand every occurrence to save one symbol. Assess the recommendation.
+57. **Writer.** A lemma states a property of arbitrary sets $X,Y$ and manipulates them in a calculation. It is applied once to $A\cap B$ and $A\cup B$ in a one-line conclusion. The author proposes defining $P=A\cap B$ and $Q=A\cup B$ for the application. What would you keep?

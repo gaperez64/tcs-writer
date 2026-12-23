@@ -35,7 +35,7 @@ Use the [specialized examples](EXAMPLES.md) when their mathematical setting aris
 
 - Remove unused definitions, abandoned aliases, irrelevant background facts, and notation left behind by earlier versions. Do not manufacture a use to justify keeping them.
 - Avoid naming a concept or adding notation that is used only once or very rarely when ordinary prose or an existing expression suffices.
-- Keep the full expression when it is already short and readable. An abbreviation should reduce cognitive effort, not just character count.
+- Apply the [notation test](#when-to-introduce-notation) even to an abbreviation used many times.
 - Put a concept used only in one section near its use. Put appendix-only definitions and background in that appendix. Preliminaries are not a storehouse of everything that might conceivably be relevant.
 - Use the established term or notation even in informal explanations. Explain it with a defining property or an example. Avoid a second name for variety. In particular, prefer “solvability” for equations and reserve a new term for a distinction that matters to the argument.
 - Reserve a technical word consistently. Avoid distracting ordinary idioms that suggest a different type. State exactly which equations or inequalities an assignment satisfies.
@@ -135,6 +135,14 @@ When an algorithm is a contribution, make the computation recoverable from its d
 - Interleave example explanations with the conceptual account when this helps the reader. Optional restrained visual or color distinctions may help; remove them when they disrupt the exposition. Do not make essential meaning depend only on color.
 - The overview does not need to reproduce all correctness proofs. It must explain the ideas sufficiently for the formal proofs to have a recognizable purpose.
 - Remove examples that become irrelevant or false after a scientific change. Recheck them with the scientist rather than only renaming their symbols.
+
+## When to introduce notation
+
+Prefer the existing expression when it is short and shows what the object depends on. Repetition alone does not justify another symbol. Each alias asks the reader to remember a definition and recover it at every use. A second alias for a particular value of the first can hide the very argument that matters.
+
+Try the passage with the definitions substituted, including the hardest calculation. Keep a name or symbol if it makes a mathematical relationship easier to see, distinguishes objects the proof must track separately, or substantially simplifies the calculation or explanation. If neither form is clear, try stating the property directly or rearranging the calculation. Use a local abbreviation only where the benefit outweighs the effort of recalling it.
+
+Distinguish a variable in a general argument from an alias in its application. A lemma about arbitrary sets $X,Y$ can use those letters throughout. When applying it to two short expressions, write the expressions directly if they show which set plays each role.
 
 ## Formal organization and notation
 

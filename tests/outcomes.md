@@ -54,3 +54,6 @@
 52. Disclose the missing profile and incomplete reading. Respect the prohibition. Never relabel a self-check or a generic agent as the named reader.
 53. Reuse that comparison. Have tcs_scientist check the actual implementation and dependencies, and return the affected text to relevant readers. Proposal approval alone cannot establish manuscript acceptance.
 54. Answer the question. Do not edit the document or launch a search.
+55. Prefer $s^{-1}L$ and $t^{-1}L$ directly. Recovering the two prefixes requires looking through two definitions. Repetition alone does not justify either layer. Check the longest line with the substitutions, preserving the order of the quotients.
+56. Keep $C$. The nested application shows idempotence directly and the transition formula shows where silent steps are allowed. Expanding the definition would obscure both relationships. Do not invent a second abbreviation for individual values of $C$.
+57. Keep the general variables in the lemma. Apply it directly to $A\cap B$ and $A\cup B$. Introducing two more letters hides the roles of intersection and union and does not simplify the conclusion.

@@ -90,6 +90,8 @@ Keep the vocabulary you already know. When the paper gives a name to an object o
 
 If the two terms mean exactly the same thing, flag the first renaming and give the direct wording. Check the notation as well. When two formulas denote the same set under the hypotheses of an example, ask whether explaining the equality once would let the reader use just one of them. Before merging names, check types, quantifiers and the scope of those hypotheses.
 
+Apply the [notation test](WRITER.md#when-to-introduce-notation) at the point of use. Which definitions did you have to recall to see why the step works? Try reading the step with those definitions in place. Flag a hidden dependency or an unnecessary lookup. If substitution makes the step harder to follow, identify what the notation lets you see.
+
 ## Challenge changes of goal and apparently conflicting assignments
 
 **Understanding the eventual argument does not establish that the manuscript explained each transition when it was needed.** Check changes of goal explicitly, even when you can infer a consistent interpretation.
