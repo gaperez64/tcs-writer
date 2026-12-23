@@ -12,7 +12,9 @@ Write the quantifiers before choosing a representation. For a family of conclusi
 
 ## Earn the generality
 
-Start with the natural instance. Identify the first inference or recursive call that needs more information. Exhibit a pair of cases the new object distinguishes or an operation it makes possible. Where a general statement earns its place, explain the specialization explicitly.
+Compare the natural input with the form used in the proof. A stronger result can simplify the definition even if it costs a normalization lemma. Identify which restrictions disappear, prove that the reduction preserves the required answers in both directions and check how to recover them. Retain hypotheses the problem genuinely needs.
+
+For a stronger induction statement, identify the recursive call it makes possible or the cases it unifies. Show how to recover the original claim. Weigh these gains against any extra parameters, prerequisites and proof obligations.
 
 If the proof takes pages to motivate, first try changing the construction. Look for a mathematical step that disappears, a shared invariant or a strictly smaller dependency. Renaming a tree as a recursively defined task can leave the whole construction intact.
 

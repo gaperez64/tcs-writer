@@ -68,6 +68,12 @@ This is a discipline for organizing the argument, not a five-sentence template t
 - Replace “most cases,” “the other objects,” or “the remaining requirement” with an identifiable set of cases or a stated condition.
 - Look for a conceptually simpler correct argument when the exposition requires a large amount of artificial machinery. Ask the scientist to investigate; changing the vocabulary alone does not simplify the argument.
 
+### Choose the natural scope
+
+Prefer a stronger statement when it simplifies a definition, an induction or an argument. A simpler definition counts even if the proof gains a short lemma. Compare what the reader must assume at the outset with what the proof must establish later. Keep a strengthening that only extends the range of applications separate unless that extension is itself a goal.
+
+If a restriction comes from the proof technique, consider defining the ordinary input first and deriving the convenient form when needed. Have the scientist check that the reduction preserves the requested answers and show how to recover them on the original input. Keep essential hypotheses explicit. When a stronger induction statement does the work, show how its specialization answers the original question.
+
 ### Test the sentence and the route
 
 - Read each sentence with only the preceding context. The reader needs its purpose by the end of the sentence, including a display that completes it. When the reason appears later, try moving the reason earlier or joining the statements. Avoid ceremonial motivation when the purpose is apparent.

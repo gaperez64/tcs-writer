@@ -46,3 +46,6 @@
 44. Equality persists by applying the same function repeatedly. Finiteness and descent ensure some equality occurs. The previous counterexample violates the new assumption. Respect both scope restrictions.
 45. The exponential result is ancillary. Pursue the concrete repair before declaring a dead end. Check any recovery of the bound and its effect on the simplification independently.
 46. Verify both claims and trace every use. If the forward implication suffices, audit the restricted proof of the application. Report the equivalence as refuted separately. Agreement by vote cannot settle either implication.
+47. Favor the natural syntax. Bracket unions using associativity and explain why the same words are accepted. Removing a proof-specific restriction is a gain even with an extra lemma. Keep the minimum arity in scope.
+48. Reject the unchanged return value. One ternary union becomes two binary nodes, adding a vertex. Preserve original nodes or subtract the added nodes if the reduction is used. Language equivalence alone does not preserve this output.
+49. Keep the arbitrary starting state and specialize at the initial state. This makes the induction applicable to suffixes. Defer the weighted version because it adds machinery without simplifying the task.

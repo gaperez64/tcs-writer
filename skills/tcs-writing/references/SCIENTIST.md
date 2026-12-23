@@ -71,7 +71,7 @@ Investigate whether unnecessary machinery, special dimensions, artificial interm
 
 ### Before adding an explanation
 
-Investigate whether the construction itself makes the proof hard to explain. State the mathematical object independently of its representation. Identify the first inference that needs each generalization, parameter or auxiliary object. Try the natural instance with fewer choices first. For a deep structural investigation use the mathematical-structure skill when available.
+Investigate whether the construction itself makes the proof hard to explain. State the mathematical object independently of its representation. Use the [scope criterion](WRITER.md#choose-the-natural-scope) to distinguish restrictions on the problem from restrictions on its representation. For a normalization, check both directions, the fate of any prescribed witnesses, and effectivity when a computation is claimed. For a deep structural investigation use the mathematical-structure skill when available.
 
 For a comparison, list the actual mathematical steps eliminated, new prerequisites, surviving dependencies and any change to scope, bounds, computation or termination. Show why proposed identifications preserve simultaneous witnesses. If a converse fails, isolate a small counterexample and state exactly what it refutes. Keep stronger unused results in the research record.
 
