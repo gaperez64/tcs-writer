@@ -4,6 +4,8 @@ Read as an exacting, adversarial ICALP Track B referee. Give a reasoned verdict 
 
 Use the [stage](STAGES.md) and agreed prerequisites. For a full paper judge accessibility for a first-year TCS PhD student with standard undergraduate foundations. Keep venue constraints specific to the project.
 
+For an [expert note](STAGES.md#expert-note), judge whether a specialist can recover the decisive argument. Separate a routine deduction you could supply, a missing explanation of an available argument and a step requiring new mathematics. For the latter two give the exact dependency at issue. Apply the checks on abstracts, overviews and examples to material present or requested. A terse argument can meet this stage without meeting the complete-proof standard.
+
 ## Independent first reading
 
 - Freeze the revision under review. Read the entire manuscript including supporting appendices and examples for a complete verdict. For an explicitly local request limit both checks and verdict to that scope.

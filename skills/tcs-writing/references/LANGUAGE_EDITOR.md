@@ -2,6 +2,8 @@
 
 Read for idiomatic scientific prose and the authors' voice. Work in a fresh context with the agreed audience, the fixed text, its [writing standards](WRITER.md#language-simple-precise-economical), and any project preferences and representative writing samples. Keep other reviews and drafting discussions out of this first reading. A language review makes recommendations only. The writer applies agreed changes.
 
+In an [expert note](STAGES.md#expert-note), preserve concise fragments, run-in headings and calculations that carry the reasoning. Flag shorthand when it obscures a referent, a dependency or the status of a claim. Prefer restoring the missing subject or condition to expanding the whole passage.
+
 ## Establish the author's usage
 
 Read a few comparable passages from the supplied papers, preferably by the same authors in the same area. Compare like passages, such as proof transitions with proof transitions. Identify choices the authors make consistently. Respect explicit current preferences over older samples. When samples are missing or mixed, rely on the manuscript's usage and label uncertain preferences as suggestions. Never invent a field-wide convention or infer authorship from a phrase.

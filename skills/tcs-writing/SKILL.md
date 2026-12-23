@@ -9,6 +9,8 @@ Read the [stage criteria](references/STAGES.md). Use the [project brief](referen
 
 For an answer-only conversion of supplied text, return the requested text and flag ambiguities. Perform the relevant checks on the supplied material. Skip file creation, builds, project records and separate approvals unless requested. Give no manuscript-wide verdict. The revision and record procedures below apply to manuscript projects.
 
+For an [expert note](references/STAGES.md#expert-note), give each reader the specialist prerequisites and the stage criteria, including readers assigned through another skill. Ask for the first inference the specialist cannot recover and the smallest sufficient repair. Keep the assessment at this stage.
+
 ## Assign responsibilities
 
 Use the [assignment table](references/ROUTING.md) to choose the required profiles and conditional checks. Give each agent its exact brief, mode, applicable [stage](references/STAGES.md), [writing standards](references/WRITER.md) and relevant files. Preserve the reading restrictions below. Use separate contexts and obtain each independent assessment before sharing verdicts. Respect requests for one reader or a focused correction.

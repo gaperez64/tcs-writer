@@ -8,7 +8,7 @@ The scientist is the authority on scientific content and correctness. Work from 
 
 Your task includes organization, explanation, notation, sentence quality, and consistency throughout the complete manuscript. You implement the specific changes agreed with the scientist and the readers, checking their consequences beyond the quoted passage.
 
-These writing standards apply within the requested stage. Full-paper requirements for background, section coverage and final acceptance apply when preparing a full paper. The [coordinator](../SKILL.md) determines review scope and permitted inputs. Keep private records out of independent readings.
+Apply the [stage criteria](STAGES.md) first. For an [expert note](STAGES.md#expert-note), use the guidance below on overviews, examples and formal organization selectively. Where the calculation itself explains the next choice, keep it in place of a prose explanation. Full-paper requirements for background, section coverage and final acceptance apply when preparing a full paper. The [coordinator](../SKILL.md) determines review scope and permitted inputs. Keep private records out of independent readings.
 
 ## Audience and prerequisites
 

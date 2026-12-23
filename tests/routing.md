@@ -22,6 +22,7 @@ Use the request column alone for a live trial. The expected skill and required p
 | Review motivation and mathematical precision across the note. | Review the full mathematical exposition | mathematical-exposition | tcs_argument, tcs_precision | Collect reports before sharing them. |
 | Have the student compare these proofs. | Ask for a student reading | tcs-writing | tcs_student | Independent comparison only. No verdict on validity or final manuscript acceptance. |
 | Check stock phrases and authorial vocabulary against my writing samples. | Review language and authorial idiom | tcs-writing | tcs_language_editor | Give recommendations only. |
+| Write a terse expert note from the supplied proof and have the argument and readability checked. | Write an expert note | tcs-writing | tcs_scientist, tcs_writer | Give tcs_argument in progression mode and tcs_student the specialist prerequisites. Stop before the structured note. |
 | Convert the supplied note to a structured note and stop. | Structure a note | tcs-writing | tcs_scientist, tcs_argument, tcs_writer, tcs_auditor | Architecture mode. Write the requested note only. |
 | Expand the verified argument to a complete proof for specialists. | Expand a verified proof | tcs-writing | tcs_scientist, tcs_writer, tcs_student | Developmental reading. Stop before a full-paper rewrite. |
 | Integrate the argument we just approved. | Integrate an approved argument | tcs-writing | tcs_scientist, tcs_writer | Reuse checks on unchanged arguments. Recheck the implemented text. |

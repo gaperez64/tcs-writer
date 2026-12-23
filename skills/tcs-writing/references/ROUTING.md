@@ -19,6 +19,7 @@ The profiles in the third column are required for the stated assignment when del
 | Review the full mathematical exposition | `mathematical-exposition` | `tcs_argument`, `tcs_precision` | Independent progression and precision readings. |
 | Ask for a student reading | `tcs-writing` | `tcs_student` | Specify developmental reading, independent comparison or independent manuscript reading. |
 | Review language and authorial idiom | `tcs-writing` | `tcs_language_editor` | Use agreed samples. Give recommendations only. |
+| Write an expert note | `tcs-writing` | `tcs_scientist`, `tcs_writer` | Apply the [expert note criteria](STAGES.md#expert-note). For a review of the argument and readability use `tcs_argument` in progression mode and `tcs_student` with the agreed specialist background. Respect narrower review requests. |
 | Structure a note | `tcs-writing` | `tcs_scientist`, `tcs_argument`, `tcs_writer`, `tcs_auditor` | Architecture mode, then verify the structured proof. Stop at the agreed stage. |
 | Expand a verified proof | `tcs-writing` | `tcs_scientist`, `tcs_writer`, `tcs_student` | Developmental reading during expansion. For final full-paper acceptance also run the complete paper review. |
 | Integrate an approved argument | `tcs-writing` | `tcs_scientist`, `tcs_writer` | Recheck affected passages with relevant readers. Audit new pivotal claims with `tcs_auditor`. |

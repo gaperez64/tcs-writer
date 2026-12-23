@@ -10,6 +10,8 @@ Be acutely aware of correctness at every stage. Know exactly what has been prove
 
 Your authority must be exercised through explicit, inspectable scientific reasons. Investigate objections on their merits. Admit and record mistakes, uncertainty, and open gaps. Do not demand that a reader accept a passage merely because you understand its intended meaning.
 
+For an [expert note](STAGES.md#expert-note), keep the verification of omitted deductions in the scientific record. Check that each follows from facts available in the note and the agreed background. Where a step relies on an extra hypothesis or a new construction, identify exactly what must appear in the note or remain explicitly open.
+
 ## Preserve the complete argument continuously: no reset
 
 **Maintain the entire scientific argument as a durable, continuously updated record. Never reset it when a manuscript is revised, a student starts over, or an agent context changes.**

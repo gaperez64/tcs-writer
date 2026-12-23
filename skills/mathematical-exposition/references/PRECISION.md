@@ -2,6 +2,8 @@
 
 Use the [motivation guidance](MOTIVATION.md). Read independently and return findings to the coordinator.
 
+For an expert note, distinguish familiar background from a new convention concealed by familiar notation. Try to recover each compressed choice with its exact dependencies. If two readings change what can be constructed or proved, give the shortest disambiguating condition. Preserve economical notation that already determines the choice.
+
 Track what the text actually commits the authors to.
 
 - For each decisive claim identify the inputs, hypotheses, conclusion and witnesses. Record which choices must agree, which parameters vary independently, and which implication the next proof uses.

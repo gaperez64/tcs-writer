@@ -4,7 +4,14 @@ Choose the requested endpoint. An existing manuscript may enter at any stage. A 
 
 ## Expert note
 
-A specialist who knows the problem should be able to identify the objects, recover the construction and reconstruct the decisive arguments. Preserve useful terseness. Define every original object and bind every variable. Identify assumptions, dependencies, the hard steps and any genuinely incomplete claim. An omitted routine derivation differs from a gap in the proof.
+Write for a specialist who knows the problem and the agreed background but has never seen this proof. The reader should be able to reconstruct the argument from the note alone.
+
+- Lead with the result, its hypotheses and what it lets us do. Organize the note around the objects constructed, how they are obtained and why they suffice. Let the step that needs an object motivate its definition. A short heading, a formula or a few words can supply the reason.
+- Use established vocabulary without reteaching the prerequisites. Define every new object and nonstandard convention before use. Bind the variables and show which choices depend on which inputs. Prefer a short, meaningful expression to an alias. Use the [notation test](WRITER.md#when-to-introduce-notation) to keep names that expose a relationship or simplify the hardest calculation.
+- Give the decisive steps once. Preserve the invariant, witness choices or decrease on which the proof turns. For an algorithm, distinguish what is computed from what is used only to prove correctness or termination. Let the reader supply routine deductions. If a step takes a new idea, supply it or mark the precise gap.
+- Prefer a direct calculation or a terse proof hint when it carries the argument. Omit routine derivations, repeated summaries and historical discussion. Add an example or overview only if it explains a necessary choice more economically. Formal theorem environments and full sentences throughout are optional.
+
+Stop when a specialist can recover the construction and justify its critical steps. Preserve any explicit limits on what has been proved. Leave formal restructuring, proof completion and teaching the subject to their respective stages.
 
 ## Structured note
 

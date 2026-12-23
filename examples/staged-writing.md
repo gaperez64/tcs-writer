@@ -2,6 +2,12 @@
 
 Suppose the author has a short note proving a decision theorem. Keep each request separate. Stop after each deliverable. Supply the approved source, its prerequisites, protected files and scientific record when resuming. Use the recipient's actual tools and file names.
 
+## Writing the expert note
+
+If the argument is supplied in working notes, begin here.
+
+> Use $tcs-writing to write note.tex from the supplied argument. Assume a specialist who knows the problem and the listed background. Show what is constructed, how and why it suffices. Have the argument and readability checked at the expert note stage. Flag unresolved steps. Stop before formal restructuring.
+
 ## 1. Expose the logical structure
 
 > Use $tcs-writing and $mathematical-structure. Preserve note.tex and write structured.tex for a specialist new to this proof. Keep the order unless a dependency requires a move. Identify the independent statements, proof boundaries and remarks. Record gaps. Defer the introduction and background. Give `tcs_argument` in architecture mode only the statements, headings, definitions, dependencies and central ideas before comparing against the proof.

@@ -2,6 +2,8 @@
 
 Use the [motivation guidance](MOTIVATION.md). Read independently and return findings to the coordinator.
 
+For an expert note, assume the agreed specialist background and no knowledge of this particular proof. Trace the result through the construction to the decisive inference. A heading, formula or choice of order may already show why an object is needed. Apply the checks below to the material present. Recommend an overview, example or additional prose only if it resolves a specific break in the argument more economically than a local change.
+
 Read as a person trying to discover why the proof takes this route. Use the prompts below privately. In the paper prefer a direct explanation or a better order.
 
 1. Locate the first sentence that makes the problem matter. Identify the known result, what it leaves unresolved and the decisive idea. A secondary application should receive space proportionate to its role.
