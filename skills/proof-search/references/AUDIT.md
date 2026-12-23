@@ -11,6 +11,18 @@ Then give both the same candidate and its actual dependencies. Have them check t
 
 Distinguish a false claim, a missing mathematical argument, an omitted routine step and a presentation concern. Identify the first unsupported implication. The coordinator adjudicates on the evidence. A vote cannot settle the mathematics. Send a precise gap back for repair. Recheck the changed statement, proof and dependent applications, using a fresh challenge for a new pivotal claim.
 
+## Compare simplifications before adoption
+
+Before recommending a simplification or passing it to a writer, obtain three independent assessments. Keep the scientific checks above, including both auditors for pivotal results. Add an argument reviewer and a student in separate contexts for the serious alternatives. One comparison can cover several candidates. Respect explicit limits on delegation or scope.
+
+Give both readers the same baseline, proposed arguments, affected statements and applications, audience and prerequisites. Withhold the search history, intended benefit and other verdicts until each reader reports. Use the installed role briefs when available. For a standalone installation give readers the assignments below.
+
+- **Proof auditor** (`tcs_auditor`). Establish what each argument proves and what mathematical work it removes or adds. Check the consequences for later uses.
+- **Argument reviewer** (`tcs_argument`). Reconstruct why each proof takes its route. Identify where the need for each new object or change of goal first becomes visible. Flag a detour even if each step is easy to follow. Say whether reordering would suffice or the construction itself needs work.
+- **Student** (`tcs_student`). Read each alternative in order with the agreed background. Reconstruct the key step from what is available there. Identify the first difficulty, what must be remembered and which version is easier to follow, with reasons.
+
+Report the mathematical verdict, each reader's assessment and the coordinator's decision separately. Resolve discrepancies at the disputed passage or inference. A shorter proof may move work into a definition or a later application. Retain the baseline if no gain is established. Recheck substantive repairs with the affected readers. A comparison authorizes neither edits nor final manuscript acceptance. If independent readings are unavailable, disclose the limitation and label the comparison provisional.
+
 ## Continue or stop
 
 | Evidence | Coordinator's action |
@@ -22,4 +34,4 @@ Distinguish a false claim, a missing mathematical argument, an omitted routine s
 | Every planned route has a documented mathematical dead end and no concrete repair remains | End the round with the scoped failures and any remaining open problem. Exhausting these routes alone proves no impossibility theorem. |
 | The user stops the work or a real limit prevents further work | Respect the limit. Report unfinished obligations, pending jobs and a restart point as inconclusive. |
 
-At each handoff retain a route's result, supporting evidence, first open step and recomputation instructions only where needed. Retire finished assignments once their results are secured. For a requested reader comparison, obtain a student's independent reconstruction before describing the intended benefit. Keep reader preference separate from proof verification.
+At each handoff retain a route's result, supporting evidence, first open step and recomputation instructions only where needed. Retire finished assignments once their results are secured.

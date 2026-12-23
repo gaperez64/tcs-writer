@@ -136,12 +136,17 @@ class Distribution(unittest.TestCase):
                 directory = self.project / profile
                 directory.mkdir()
                 self.install("--profile", profile, target=directory)
-                for role, brief in (("tcs_searcher", "proof-search/references/SEARCH.md"),
-                                    ("tcs_auditor", "mathematical-structure/SKILL.md")):
+                reader_effort = "xhigh" if profile == "research" else "high"
+                for role, brief, expected_effort in (
+                    ("tcs_searcher", "proof-search/references/SEARCH.md", effort),
+                    ("tcs_auditor", "mathematical-structure/SKILL.md", effort),
+                    ("tcs_argument", "paper-narrative-review/references/ARGUMENT.md", reader_effort),
+                    ("tcs_student", "tcs-writing/references/STUDENT.md", reader_effort),
+                ):
                     path = directory / ".codex" / "agents" / (role + ".toml")
                     agent = tomllib.loads(path.read_text())
                     self.assertEqual(agent["model"], "gpt-6.3-astra")
-                    self.assertEqual(agent["model_reasoning_effort"], effort)
+                    self.assertEqual(agent["model_reasoning_effort"], expected_effort)
                     self.assertEqual(agent["sandbox_mode"], "read-only")
                     self.assertIn(brief, agent["developer_instructions"])
                     self.assertTrue((directory / ".agents" / "skills" / brief).is_file())

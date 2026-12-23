@@ -14,6 +14,8 @@ A **skill** is a procedure for a task. A **role** describes the responsibility o
 | [paper-narrative-review](skills/paper-narrative-review/SKILL.md) | Read for progression and precision independently. Review only, or revise when asked. |
 | [mathematical-typesetting](skills/mathematical-typesetting/SKILL.md) | Inspect source and rendered pages together. |
 
+Before adopting a mathematical simplification, [compare it with the current proof](skills/proof-search/references/AUDIT.md#compare-simplifications-before-adoption). The proof auditor checks validity, the argument reviewer follows the mathematical motivation, and the student tests what a reader can reconstruct at each step.
+
 ## Install
 
 Clone this repository beside your project. You can simply point an assistant to the relevant `SKILL.md` in this checkout. For [skill discovery](https://developers.openai.com/codex/skills/) use the installer from the checkout with Python 3.11 or later, standard library only. Choose one of these alternatives.
