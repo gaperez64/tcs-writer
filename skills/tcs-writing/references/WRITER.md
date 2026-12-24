@@ -159,12 +159,17 @@ Distinguish a variable in a general argument from an alias in its application. A
 - Give a substantive step a lemma and proof when a remark conceals a real argument, especially a nontrivial change of representation.
 - Label a proof sketch using the corresponding environment. Locate the full proof, or in a note explicitly identify what remains to be supplied. When a theorem is stated before the lemmas supporting it, a short proof can give an overview with precise forward references; do not put pages of subsequent development, examples, and separate lemmas inside that proof environment. Its vocabulary must already be understandable.
 - Divide a long proof into internal facts with their own proofs only when this clarifies its structure. In LaTeX, use a page-breakable box with a modest rightward indent and a left rule for nested proofs; a breakable `tcolorbox` is suitable. Do not add nested proofs gratuitously.
-- Use notation consistent with mathematical types and customary associations.
 - Choose notation that distinguishes objects from their representations, a fixed object from members of an indexed family, and an arbitrary object from a special instance. Explain any offset between an index and a level. Write out a short operation used once.
 - Prefer a Cartesian product for ordinary pairs when direct-sum notation contributes nothing. Do not replace a mathematically meaningful internal direct sum indiscriminately.
 - Use `\colon` in LaTeX function domain/codomain declarations.
 - Explain degree restrictions, coordinate counts, and dimension formulas when introduced. Do not leave a parameter looking arbitrary.
 - Keep notation and terminology consistent across the overview, main text, examples, appendices, captions, and conclusion. Where a descriptive label could be ambiguous, include the object's symbol.
+
+### Make mathematical types recognizable
+
+Before choosing a symbol, check how the authors denote other objects of the same kind. Normally draw their names from the same family of letters, keeping the alphabet, capitalization and typeface consistent. Follow the manuscript's established conventions and use customary notation where the authors have left the choice open.
+
+Vary the notation when the difference conveys a mathematical distinction. For example, a proof may use $i,j,k$ for indices and $m,n$ for lengths even though both are integers. Check that the reader can tell what a departure means. Keep the declarations of type explicit wherever the notation alone would leave a choice.
 
 ## Language: simple, precise, economical
 

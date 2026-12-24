@@ -94,6 +94,8 @@ If the two terms mean exactly the same thing, flag the first renaming and give t
 
 Apply the [notation test](WRITER.md#when-to-introduce-notation) at the point of use. Which definitions did you have to recall to see why the step works? Try reading the step with those definitions in place. Flag a hidden dependency or an unnecessary lookup. If substitution makes the step harder to follow, identify what the notation lets you see.
 
+When a symbol reappears after a gap, what [kind of object](WRITER.md#make-mathematical-types-recognizable) do you expect from the notation and the text so far? If the choice of letters or typeface suggests the wrong type, give the first misleading use and the convention that led you to that reading.
+
 ## Challenge changes of goal and apparently conflicting assignments
 
 **Understanding the eventual argument does not establish that the manuscript explained each transition when it was needed.** Check changes of goal explicitly, even when you can infer a consistent interpretation.

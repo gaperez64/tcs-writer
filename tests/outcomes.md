@@ -64,3 +64,7 @@
 62. Drop the supposition and the closing contradiction. For arbitrary $x,y$, equality of the composite images implies $f(x)=f(y)$ and then $x=y$. This proves injectivity directly. No step uses the negated conclusion.
 63. Keep the proof. The assumption supplies an incoming edge at every step, so finiteness alone forces a cycle. Induction adds work without clarifying the argument.
 64. Keep the direct proof of the negative claim. The impossible parity of a common word establishes exactly the stated exclusion.
+65. “Choose a state $s\in P$ and a set of states $S$ containing $s$.” Follow the authors' alphabet and case conventions. The original $\gamma$ suggests an input symbol and the original $s$ suggests a state.
+66. Prefer $\mathcal C$ for the additional class if available, including in $L\in\mathcal C$. The plain capital suggests an individual language. Keep $L$ for the input language and check for collisions before suggesting a replacement.
+67. Keep the two families. They help the reader recover distinct roles even though the underlying type is the same. The sentence also recalls both roles after the gap.
+68. Compare the rendered figure and caption with the manuscript's vector and scalar glyphs. Check the figure's fonts and export path for a lost distinction. Report the affected labels and preserve the symbols. A mathematical rename requires the writer's attention.

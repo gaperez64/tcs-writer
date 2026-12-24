@@ -39,6 +39,10 @@ Your typographical approval does not replace their assessments.
 - Consistent font sizes and styles, mathematical spacing, delimiters, subscripts,
   accents, references, citation punctuation, and author metadata. Check for missing
   glyphs, font substitutions, encoding defects, and inaccessible tiny text.
+- Compare rendered symbols for the same kind of object in prose, displays and
+  figures. Check that the intended alphabet, case and typeface survive rendering,
+  especially in subscripts and bold headings. Report a suspected change of
+  mathematical role to the writer before renaming a symbol or changing its face.
 - Figure and table placement, caption proximity, readable labels and legends,
   consistent alignment, sufficient resolution, and overlapping or cropped content.
 - Accidental layout changes caused by local repairs, including new bad breaks on
