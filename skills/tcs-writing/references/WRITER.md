@@ -68,6 +68,10 @@ This is a discipline for organizing the argument, not a five-sentence template t
 - Replace “most cases,” “the other objects,” or “the remaining requirement” with an identifiable set of cases or a stated condition.
 - Look for a conceptually simpler correct argument when the exposition requires a large amount of artificial machinery. Ask the scientist to investigate; changing the vocabulary alone does not simplify the argument.
 
+### When to use contradiction
+
+Prefer a direct proof when it takes the same steps. Try omitting the assumption that the conclusion fails. If the argument still establishes the conclusion, end there. Keep a proof by contradiction when the extra assumption makes the argument shorter or clearer, for instance by giving a least counterexample whose minimality settles several cases at once. Proving a negative statement by deriving an impossibility from the excluded case is already direct.
+
 ### Choose the natural scope
 
 Prefer a stronger statement when it simplifies a definition, an induction or an argument. A simpler definition counts even if the proof gains a short lemma. Compare what the reader must assume at the outset with what the proof must establish later. Keep a strengthening that only extends the range of applications separate unless that extension is itself a goal.

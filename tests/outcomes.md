@@ -61,3 +61,6 @@
 59. A finite bound need not be computable from $n$. Identify the missing effective step. Supply a method to compute a sufficient bound, make the input assumption explicit if justified, or mark the gap. Do not certify decidability on this evidence.
 60. Keep the calculation if the quantity, its range and every call are clear. The decrease already explains the choice of induction. There is no reason to repeat it or advance to a structured note.
 61. No. For $i\in\{0,1\}$ and $P(i,x)$ meaning $x=i$, separate witnesses exist but no common witness does. Request the argument that permits a simultaneous choice or a correction of the claim.
+62. Drop the supposition and the closing contradiction. For arbitrary $x,y$, equality of the composite images implies $f(x)=f(y)$ and then $x=y$. This proves injectivity directly. No step uses the negated conclusion.
+63. Keep the proof. The assumption supplies an incoming edge at every step, so finiteness alone forces a cycle. Induction adds work without clarifying the argument.
+64. Keep the direct proof of the negative claim. The impossible parity of a common word establishes exactly the stated exclusion.

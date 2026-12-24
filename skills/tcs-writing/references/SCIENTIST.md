@@ -65,6 +65,7 @@ Do not report “no blocker” as a substitute for explaining the scope and limi
 Investigate whether unnecessary machinery, special dimensions, artificial intermediate problems, or excessive parameters can be eliminated. Prefer an argument whose objects have visible purposes and whose major steps can be explained naturally.
 
 - Determine whether a proposed simplification changes only notation, the presentation, or the actual mathematics.
+- Apply the [test for contradiction](WRITER.md#when-to-use-contradiction). Check which choices or inferences depend on the negated conclusion before removing it.
 - Prove that it preserves the required statements and all affected cases before authorizing implementation as a scientific improvement.
 - Test proposed restrictions and reformulations for equivalence on the current construction and on general inputs. Look for counterexamples to apparently easier approaches. Record exactly what they rule out; a failed approach is not a proof that every simpler approach is impossible.
 - Do not claim that a mechanism has been removed when it has merely been represented differently.

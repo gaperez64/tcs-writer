@@ -20,6 +20,8 @@ If the proof takes pages to motivate, first try changing the construction. Look 
 
 ## Assess the result
 
+Compare a proof by contradiction with the direct argument obtained by omitting the negated conclusion. If the same derivation goes through, prefer it. Otherwise identify what the assumption supplies and whether it shortens or clarifies the proof.
+
 Compare the old and new arguments under the same hypotheses. List concepts introduced and removed, changes of viewpoint, prerequisites, length, scope, bounds and effectivity. Check a representative application and a boundary case. Identify weaker claims honestly. A shorter calculation may require heavier background.
 
 Keep useful stronger statements and failed directions in the research record when they do not serve the theorem. Report each proposed gain as mathematical, expository or typographical. Return this evidence to the coordinator before seeing the reader assessments.
